@@ -1,0 +1,63 @@
+{
+    "allowChangeSubscription": false,
+    "dataExploration": false,
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "localhost/Call Statistics",
+        "id": "localhost_aCallIAAaStatistics",
+        "live": false,
+        "title": "Call Statistics"
+    },
+    "defaultFilterRelations": null,
+    "desc": "",
+    "filterRelations": [
+    ],
+    "filters": "./filters.json",
+    "hierarchies": [
+    ],
+    "layout": "./layout.json",
+    "oid": "647897f7be7e45003492535e",
+    "settings": {
+        "autoUpdateOnFiltersChange": true
+    },
+    "style": {
+        "palette": {
+            "colors": [
+                "#00cee6",
+                "#9b9bd7",
+                "#6EDA55",
+                "#fc7570",
+                "#fbb755",
+                "#218A8C"
+            ],
+            "name": "Vivid"
+        }
+    },
+    "subscription": {
+        "active": false,
+        "context": {
+            "dashboardid": "647897f7be7e45003492535e"
+        },
+        "emailSettings": {
+            "isEmail": true,
+            "isPdf": false
+        },
+        "executionPerDay": 1,
+        "isDataChange": true,
+        "reportType": {
+            "inline": true
+        },
+        "schedule": "* * * * * *",
+        "startAt": "2023-06-01",
+        "subscribe": false,
+        "timezone": 240,
+        "type": "onUpdate",
+        "tzName": "America/New_York"
+    },
+    "title": "Call Statistics Details",
+    "widgets": [
+        "./widgets/64789a00be7e4500349253df/widget.json",
+        "./widgets/65c2881ac70db000326ec8d0/widget.json"
+    ]
+}

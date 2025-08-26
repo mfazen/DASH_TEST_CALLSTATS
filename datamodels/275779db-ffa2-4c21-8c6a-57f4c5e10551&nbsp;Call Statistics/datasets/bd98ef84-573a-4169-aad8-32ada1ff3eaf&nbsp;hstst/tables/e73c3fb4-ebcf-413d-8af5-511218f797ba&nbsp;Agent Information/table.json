@@ -1,0 +1,93 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQ_ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQ_ID",
+            "oid": "51e6bb4a-8c41-4e59-8b90-40cfb09fae4b",
+            "precision": 41,
+            "scale": 0,
+            "size": 41,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Answering Agent ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Answering Agent ID",
+            "oid": "e1b153c7-7b72-45ee-a379-9ae085ba3791",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Answering Agent Mode",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Answering Agent Mode",
+            "oid": "7e655510-de1b-4bba-a6c0-34a8ac644279",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Last Observer Agent ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Last Observer Agent ID",
+            "oid": "b4304855-8056-48aa-b82e-ca1eba022ca2",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Origintating Agent ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Origintating Agent ID",
+            "oid": "49495712-5a4b-4c6f-9e84-58e80509ebae",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Originating Agent Reason Code",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Originating Agent Reason Code",
+            "oid": "fdbd1b6c-22aa-4d00-9f38-be4572ca3461",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        }
+    ],
+    "configOptions": {
+        "importQuery": "SELECT \r\nCALLID || SEGMENT || SEGSTART\r\n                AS UNIQ_ID,\r\nANSLOGIN\t    AS \"Answering Agent ID\",\r\nANSREASON\t    AS \"Answering Agent Mode\",\r\nLASTOBSERVER\tAS \"Last Observer Agent ID\",\r\nORIGLOGIN\t    AS \"Origintating Agent ID\",\r\nORIGREASON\t    AS \"Originating Agent Reason Code\"\r\n\r\nFROM BPAAS.ACT_CALL_HISTORY\r\n\r\nWHERE DATE(TO_DATE(LEFT(SEGSTART,10),'MM/DD/YYYY')) > CURRENT_DATE - 2 YEAR\r\n\r\nWITH UR"
+    },
+    "dataset": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "hidden": false,
+    "id": "tq_mBSXD7368",
+    "isMaterialized": false,
+    "name": "Agent Information",
+    "oid": "e73c3fb4-ebcf-413d-8af5-511218f797ba",
+    "schemaName": "hstst",
+    "tupleTransformations": [
+    ],
+    "type": "base"
+}

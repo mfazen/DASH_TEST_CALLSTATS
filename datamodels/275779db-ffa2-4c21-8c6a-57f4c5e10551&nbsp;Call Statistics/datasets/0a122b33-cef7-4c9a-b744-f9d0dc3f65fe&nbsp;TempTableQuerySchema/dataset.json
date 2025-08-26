@@ -1,0 +1,10 @@
+{
+    "connection": "./connection.json",
+    "database": "hstst",
+    "elasticube": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "oid": "0a122b33-cef7-4c9a-b744-f9d0dc3f65fe",
+    "schemaName": "TempTableQuerySchema",
+    "tables": [
+    ],
+    "type": "extract"
+}

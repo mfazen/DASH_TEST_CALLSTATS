@@ -1,0 +1,10 @@
+{
+    "connection": "./connection.json",
+    "database": "hsrpt",
+    "elasticube": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "oid": "614f94ee-37bf-4420-8a0f-2bc35f58cfb7",
+    "schemaName": "hsrpt",
+    "tables": [
+    ],
+    "type": "extract"
+}

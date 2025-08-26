@@ -1,0 +1,129 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQ_ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQ_ID",
+            "oid": "5768aa3a-52e8-4ff8-ba27-ca04e889f4b0",
+            "precision": 41,
+            "scale": 0,
+            "size": 41,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Client",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Client",
+            "oid": "81edc1a6-f8a5-4ca0-904f-1648208dc363",
+            "precision": 200,
+            "scale": 0,
+            "size": 200,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Skill Number",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Skill Number",
+            "oid": "8d8808e1-6a26-493f-9cd9-149b27488d3a",
+            "precision": 10,
+            "scale": 0,
+            "size": 10,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Plan Name",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Plan Name",
+            "oid": "d3cf21d9-b39c-4164-941a-62262b33b98d",
+            "precision": 200,
+            "scale": 0,
+            "size": 200,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Agent Skill Level",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Agent Skill Level",
+            "oid": "99e9fe30-0c29-4394-a8c3-fb5e49790d39",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Disposition Split Skill Level",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Disposition Split Skill Level",
+            "oid": "9a019d83-9e7b-4279-8dcf-c2391f145d05",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Split Skill 1",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Split Skill 1",
+            "oid": "6f266a04-55e1-48c7-afad-9ce2292b8092",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Split Skill 2",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Split Skill 2",
+            "oid": "fd908392-3605-49c7-9a60-f6eddce3d260",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Split Skill 3",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Split Skill 3",
+            "oid": "2aa6d026-0aad-46b3-be0f-adc8f56805dc",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        }
+    ],
+    "configOptions": {
+        "importQuery": "SELECT \r\nCALLID || SEGMENT || SEGSTART\r\n                AS UNIQ_ID,\r\nCLIENT\tAS \"Client\",\r\nSKILL\tAS \"Skill Number\",\r\nTRIM(REPLACE(REPLACE(SKILL_NAME,'Provider',''),'Member',''))\r\n        AS \"Plan Name\",\r\nDISPSKLEVEL\tAS \"Agent Skill Level\",\r\nDISPSPLIT\tAS \"Disposition Split Skill Level\",\r\nSPLIT1\tAS \"Split Skill 1\",\r\nSPLIT2\tAS \"Split Skill 2\",\r\nSPLIT3\tAS \"Split Skill 3\"\r\n\r\nFROM BPAAS.ACT_CALL_HISTORY\r\n\r\nWHERE DATE(TO_DATE(LEFT(SEGSTART,10),'MM/DD/YYYY')) > CURRENT_DATE - 2 YEAR\r\n\r\nWITH UR"
+    },
+    "dataset": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "hidden": false,
+    "id": "tq_rHTbp7NBS",
+    "isMaterialized": false,
+    "name": "Skill Information",
+    "oid": "439bf902-41fe-464c-af61-9f2569dd1630",
+    "schemaName": "hstst",
+    "tupleTransformations": [
+    ],
+    "type": "base"
+}

@@ -1,0 +1,213 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQ_ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQ_ID",
+            "oid": "73c389b1-ce02-4bf7-9d03-d636545ac105",
+            "precision": 41,
+            "scale": 0,
+            "size": 41,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Call Work Code1",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Work Code1",
+            "oid": "f9aadb27-4079-4ea6-b606-68b4583c647b",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Call Work Code2",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Work Code2",
+            "oid": "72f3f6d7-ee9a-454a-8738-52a819831c4b",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Call Work Code3",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Work Code3",
+            "oid": "005e181b-fa49-4284-b7d2-05805ef37607",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Call Work Code4",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Work Code4",
+            "oid": "a11f10c6-abd1-4950-8a7c-ede78c0a7283",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Call Work Code5",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Work Code5",
+            "oid": "541b020f-20aa-4fb0-a367-51045ad4eba2",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 1",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 1",
+            "oid": "06e8a21e-0d6c-456c-aede-95e9b77a9a42",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 2",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 2",
+            "oid": "53883326-f398-4da1-ac23-ff3f49add4ec",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 3",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 3",
+            "oid": "e1887831-7a15-49dc-a71e-654e892b4823",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 4",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 4",
+            "oid": "cf909e3a-e9db-4721-aa30-34472f5ff25e",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 5",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 5",
+            "oid": "027c10b1-b12a-4907-81e6-55411a87dd89",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 6",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 6",
+            "oid": "30d4c0c9-b540-49cb-8a65-816285a49ec7",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 7",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 7",
+            "oid": "503904ee-14ea-4b4d-998a-fe8710719c97",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 8",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 8",
+            "oid": "c8c5c1bf-19b7-4a89-9efe-f1acf53662da",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Event Count 9",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Event Count 9",
+            "oid": "c50e8e0f-f2ce-49d3-976e-74884495eee9",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Hold Count",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Hold Count",
+            "oid": "20f18d90-8196-4c7a-bc67-a6eceb6abe3f",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        }
+    ],
+    "configOptions": {
+        "importQuery": "SELECT \r\nCALLID || SEGMENT || SEGSTART\r\n                AS UNIQ_ID,\r\nCWC1\tAS \"Call Work Code1\",\r\nCWC2\tAS \"Call Work Code2\",\r\nCWC3\tAS \"Call Work Code3\",\r\nCWC4\tAS \"Call Work Code4\",\r\nCWC5\tAS \"Call Work Code5\",\r\nEVENT1\tAS \"Event Count 1\",\r\nEVENT2\tAS \"Event Count 2\",\r\nEVENT3\tAS \"Event Count 3\",\r\nEVENT4\tAS \"Event Count 4\",\r\nEVENT5\tAS \"Event Count 5\",\r\nEVENT6\tAS \"Event Count 6\",\r\nEVENT7\tAS \"Event Count 7\",\r\nEVENT8\tAS \"Event Count 8\",\r\nEVENT9\tAS \"Event Count 9\",\r\nHELD\tAS \"Hold Count\"\r\n\r\nFROM BPAAS.ACT_CALL_HISTORY\r\n\r\nWHERE DATE(TO_DATE(LEFT(SEGSTART,10),'MM/DD/YYYY')) > CURRENT_DATE - 2 YEAR\r\n\r\nWITH UR"
+    },
+    "dataset": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "hidden": false,
+    "id": "tq_3njLKVTZc",
+    "isMaterialized": false,
+    "name": "Work and Event",
+    "oid": "28bc5eec-afa1-4203-be41-4e1ee5413eec",
+    "schemaName": "hstst",
+    "tupleTransformations": [
+    ],
+    "type": "base"
+}

@@ -1,0 +1,442 @@
+{
+    "layout": {
+        "columns": [
+            {
+                "cells": [
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": "52px",
+                                        "maxHeight": 400,
+                                        "maxWidth": 2048,
+                                        "minHeight": 80,
+                                        "minWidth": 128,
+                                        "widgetid": "65c2867dc70db000326ec8b3"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 748.333,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 128,
+                                        "height": "36px",
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 64,
+                                        "minWidth": 64,
+                                        "widgetid": "64776b423caed1003495e3f1"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 751,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "647759ba3caed1003495e38b"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 250.333,
+                                "stretchable": false,
+                                "width": 33.333333333333336
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "647759dd3caed1003495e38f"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 250.333,
+                                "stretchable": false,
+                                "width": 33.333333333333336
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "6478b128be7e450034925473"
+                                    }
+                                ],
+                                "index": 2,
+                                "pxlWidth": 250.333,
+                                "stretchable": false,
+                                "width": 33.333333333333336
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": "384px",
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "64775c463caed1003495e397"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 375.5,
+                                "stretchable": false,
+                                "width": 50
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": "384px",
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "651c54c89d9a660032f601b6"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 375.5,
+                                "stretchable": false,
+                                "width": 50
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 128,
+                                        "height": "36px",
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 64,
+                                        "minWidth": 64,
+                                        "widgetid": "64776ba93caed1003495e3f3"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 751,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "64775d5d3caed1003495e39c"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 188.927,
+                                "stretchable": false,
+                                "width": 25.15723270440252
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "65b7bed0d1a17a00324a49a7"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 562.062,
+                                "stretchable": false,
+                                "width": 74.84276729559748
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 1028,
+                                        "maxWidth": 1028,
+                                        "minHeight": 64,
+                                        "minWidth": 48,
+                                        "widgetid": "65b7c0c0d1a17a00324a49d3"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 188.927,
+                                "stretchable": false,
+                                "width": 25.157232704402517
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "65b7c0c2d1a17a00324a49d5"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 562.062,
+                                "stretchable": false,
+                                "width": 74.8427672955975
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "647760b13caed1003495e3bb"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 188.927,
+                                "stretchable": false,
+                                "width": 25.157232704402517
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "6549485eb7f01200329bc74e"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 562.062,
+                                "stretchable": false,
+                                "width": 74.8427672955975
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "64775e923caed1003495e3af"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 190.042,
+                                "stretchable": false,
+                                "width": 25.305535585909418
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "6549483eb7f01200329bc749"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 560.948,
+                                "stretchable": false,
+                                "width": 74.69446441409059
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 1028,
+                                        "maxWidth": 1028,
+                                        "minHeight": 64,
+                                        "minWidth": 48,
+                                        "widgetid": "65b7c002d1a17a00324a49b7"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 188.927,
+                                "stretchable": false,
+                                "width": 25.157232704402517
+                            },
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "65b7c004d1a17a00324a49b9"
+                                    }
+                                ],
+                                "index": 1,
+                                "pxlWidth": 562.062,
+                                "stretchable": false,
+                                "width": 74.8427672955975
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "647767773caed1003495e3d3"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 751,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 128,
+                                        "height": "36px",
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 64,
+                                        "minWidth": 64,
+                                        "widgetid": "647894debe7e450034925340"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 751,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": 384,
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 96,
+                                        "minWidth": 128,
+                                        "widgetid": "6478afc0be7e450034925454"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 751,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    }
+                ],
+                "index": 0,
+                "pxlWidth": 751,
+                "width": 100
+            }
+        ],
+        "container": {
+            "sizzle1707244843507": {
+                "undefined": {
+                    "legend": [
+                        1774,
+                        0,
+                        false
+                    ],
+                    "parentNode": [
+                        1782.4344560459913,
+                        23,
+                        true
+                    ]
+                }
+            }
+        },
+        "instanceid": "A1955-9D7D-9B",
+        "type": "columnar"
+    },
+    "previewLayout": [
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "connection": "./connection.json",
+    "database": "hstst",
+    "elasticube": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "oid": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "schemaName": "hstst",
+    "tables": [
+        "./16c13a37-8050-4718-ad8e-09b72f104380/table.json",
+        "./28bc5eec-afa1-4203-be41-4e1ee5413eec/table.json",
+        "./439bf902-41fe-464c-af61-9f2569dd1630/table.json",
+        "./47395a4b-1b5e-4e5e-a117-0881edd99ac1/table.json",
+        "./4e60eb0d-7734-49b4-89b9-10d5314ebc9c/table.json",
+        "./7f3dbff7-b5b0-4aa9-8a5a-d6dc05f2f9e1/table.json",
+        "./cd0afa41-b51d-4a35-808c-ac596692af62/table.json",
+        "./e73c3fb4-ebcf-413d-8af5-511218f797ba/table.json"
+    ],
+    "type": "extract"
+}

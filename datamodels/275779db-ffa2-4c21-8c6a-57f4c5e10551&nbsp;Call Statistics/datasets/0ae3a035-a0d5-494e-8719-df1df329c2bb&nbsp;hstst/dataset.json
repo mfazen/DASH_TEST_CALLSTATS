@@ -1,0 +1,10 @@
+{
+    "connection": "./connection.json",
+    "database": "hstst",
+    "elasticube": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "oid": "0ae3a035-a0d5-494e-8719-df1df329c2bb",
+    "schemaName": "hstst",
+    "tables": [
+    ],
+    "type": "extract"
+}

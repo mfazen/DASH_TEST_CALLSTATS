@@ -1,0 +1,82 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "3c2ae728-c46b-4397-a898-9e8f3aa8b853",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQUE_CALL",
+            "oid": "6c927036-7514-4afa-b9e9-9d740fc4bfb1",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "a5b689c5-9c04-45bf-9ccd-6475ce91b9fd",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Average Speed of Answer SLA",
+            "oid": "7bd95bf7-d3dc-4b3f-a96c-9c954d423e78",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "9fb693fd-35ed-47bc-985f-6d2af1b86b1f",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Abandonement SLA",
+            "oid": "f5ea277d-77cf-4e44-9e1d-c6cbcb31a566",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "752c807b-3fd8-42dc-9e31-c5980494f59c",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Disconnect SLA",
+            "oid": "5a50e7db-f4e7-498e-8d01-422ac34f4f38",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "4da01eff-dd22-45d2-90f5-47e73b93c0c8",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Hold Time SLA",
+            "oid": "871a917a-d650-4025-9cf9-5e9625bbae96",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        }
+    ],
+    "dataset": "e6a5e0c2-373a-4bd3-a322-99ce0d37f88d",
+    "expression": {
+        "expression": "./table.sql",
+        "isDatabaseDialect": false,
+        "oid": "fe3c8220-333b-425f-8d23-47341770b24b"
+    },
+    "hidden": false,
+    "id": "SLA Calculation",
+    "isMaterialized": null,
+    "name": "SLA Calculation",
+    "oid": "b2d23860-981b-46fc-8a81-6d368a8bc89c",
+    "tupleTransformations": [
+    ],
+    "type": "custom"
+}

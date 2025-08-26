@@ -1,0 +1,499 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQUE_CALL",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQUE_CALL",
+            "oid": "6d4d1dcf-c5e9-41c1-91ac-5d526f9c34c3",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Call ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call ID",
+            "oid": "a03fedf4-822f-493c-9c88-5514779660b6",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Segment",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Segment",
+            "oid": "411218ac-8ded-42c7-8654-6a518bb29acf",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Call Disposition",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Disposition",
+            "oid": "9b3edea5-dd61-429c-bb68-66d4a0675f7f",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Caller Type",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Caller Type",
+            "oid": "b30aabda-9c18-47ff-99fa-6783180eb009",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Segment Start Date",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Segment Start Date",
+            "oid": "fea4ef26-2d90-4331-82ea-4c5a89f8c30e",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Segment Start Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Segment Start Time",
+            "oid": "50f26819-f565-415f-bb7d-abac0e661c08",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Segment End Date",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Segment End Date",
+            "oid": "ce118f0c-77d0-44ae-afcd-83df1bf46cdd",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Segment End Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Segment End Time",
+            "oid": "b8dd49a7-76ff-40c3-a058-153831d9dfb8",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Plan Name",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Plan Name",
+            "oid": "a4620f6c-fd4c-4112-9ef0-aafed9741734",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Universal Call Identifier",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Universal Call Identifier",
+            "oid": "e7ab5e9d-8671-4079-a800-2e5691e4cbed",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Caller Dialed Number",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Caller Dialed Number",
+            "oid": "c4e7b708-bf50-42ba-920c-893da88540e9",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "ANI Number",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "ANI Number",
+            "oid": "8201c1a6-0088-4c2b-8f9a-348e45daba81",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Answering Agent ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Answering Agent ID",
+            "oid": "8f3c3e32-c3fe-4dd1-8062-f0f768e37fca",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Agent Release Indicator",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Agent Release Indicator",
+            "oid": "cf1abcdf-affb-4a5e-91b3-86c7bfe0f881",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Transfer Indicator",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Transfer Indicator",
+            "oid": "95b786e2-7e05-4efe-8f09-95e7af7124d6",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Service Level Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Service Level Time",
+            "oid": "276d38b0-f5e7-416b-8126-ae265f05ed40",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Average Speed of Answer SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Average Speed of Answer SLA",
+            "oid": "0b56d4a7-ef81-4bfd-8e25-77ea7e7a4b31",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Abandonement SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Abandonement SLA",
+            "oid": "c37790eb-8864-4377-b941-c9a9fae58f92",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Hold Time SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Hold Time SLA",
+            "oid": "484b0c57-3d38-4262-9231-5d8ff4740301",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Disconnect SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Disconnect SLA",
+            "oid": "4f1e8226-9510-4d88-b76d-7ac7fcadc442",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Updated Average Speed of Answer SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Average Speed of Answer SLA",
+            "oid": "1d4043c3-2306-446f-a5c3-1da414a4f5c6",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Updated Abandonement SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Abandonement SLA",
+            "oid": "966dd7f6-ab04-4b87-ac21-860227886588",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Updated Hold Time SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Hold Time SLA",
+            "oid": "fbcb6096-5c6c-4d6d-bb6c-ab7d7d30dc95",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": true,
+            "id": "Updated Disconnect SLA",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Disconnect SLA",
+            "oid": "a2bfe704-6e97-4135-9c0c-7b38e699e39c",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        }
+    ],
+    "configOptions": {
+        "columnsDateTimePatterns": "{}",
+        "culture": "en-US",
+        "fieldsInFirstRow": true,
+        "staticRange": ""
+    },
+    "dataset": "38264f39-9d04-436b-bc28-16e3f027280e",
+    "hidden": true,
+    "id": "Details",
+    "isMaterialized": false,
+    "name": "Call Center SLA Dispute Log",
+    "oid": "b45d6c85-4a51-44b9-80dc-8de6f3618e19",
+    "schemaName": "/opt/sisense/storage/datasets/storage/Dispute Logs/Call Center SLA Dispute Log.xlsx",
+    "tupleTransformations": [
+        {
+            "arguments": {
+                "column": "fea4ef26-2d90-4331-82ea-4c5a89f8c30e",
+                "oid": null,
+                "type": 19
+            },
+            "type": "change-data-type"
+        },
+        {
+            "arguments": {
+                "column": "50f26819-f565-415f-bb7d-abac0e661c08",
+                "oid": null,
+                "type": 19
+            },
+            "type": "change-data-type"
+        },
+        {
+            "arguments": {
+                "column": "ce118f0c-77d0-44ae-afcd-83df1bf46cdd",
+                "oid": null,
+                "type": 19
+            },
+            "type": "change-data-type"
+        },
+        {
+            "arguments": {
+                "column": "b8dd49a7-76ff-40c3-a058-153831d9dfb8",
+                "oid": null,
+                "type": 19
+            },
+            "type": "change-data-type"
+        },
+        {
+            "arguments": {
+                "column": "276d38b0-f5e7-416b-8126-ae265f05ed40",
+                "oid": null,
+                "type": 8
+            },
+            "type": "change-data-type"
+        },
+        {
+            "arguments": {
+                "column": "6d4d1dcf-c5e9-41c1-91ac-5d526f9c34c3",
+                "displayName": "Unique Call ID (Dispute Log)",
+                "name": "Unique Call ID (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "a03fedf4-822f-493c-9c88-5514779660b6",
+                "displayName": "Call ID (Dispute Log)",
+                "name": "Call ID (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "411218ac-8ded-42c7-8654-6a518bb29acf",
+                "displayName": "Segment  (Dispute Log)",
+                "name": "Segment  (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "9b3edea5-dd61-429c-bb68-66d4a0675f7f",
+                "displayName": "Call Disposition  (Dispute Log)",
+                "name": "Call Disposition  (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "b30aabda-9c18-47ff-99fa-6783180eb009",
+                "displayName": "Caller Type (Dispute Log)",
+                "name": "Caller Type (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "fea4ef26-2d90-4331-82ea-4c5a89f8c30e",
+                "displayName": "Segment Start Date (Dispute Log)",
+                "name": "Segment Start Date (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "50f26819-f565-415f-bb7d-abac0e661c08",
+                "displayName": "Segment Start Time (Dispute Log)",
+                "name": "Segment Start Time (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "ce118f0c-77d0-44ae-afcd-83df1bf46cdd",
+                "displayName": "Segment End Date (Dispute Log)",
+                "name": "Segment End Date (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "b8dd49a7-76ff-40c3-a058-153831d9dfb8",
+                "displayName": "Segment End Time (Dispute Log)",
+                "name": "Segment End Time (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "a4620f6c-fd4c-4112-9ef0-aafed9741734",
+                "displayName": "Plan Name (Dispute Log)",
+                "name": "Plan Name (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "e7ab5e9d-8671-4079-a800-2e5691e4cbed",
+                "displayName": "Universal Call Identifier (Dispute Log)",
+                "name": "Universal Call Identifier (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "c4e7b708-bf50-42ba-920c-893da88540e9",
+                "displayName": "Caller Dialed Number (Dispute Log)",
+                "name": "Caller Dialed Number (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "8201c1a6-0088-4c2b-8f9a-348e45daba81",
+                "displayName": "ANI Number (Dispute Log)",
+                "name": "ANI Number (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "8f3c3e32-c3fe-4dd1-8062-f0f768e37fca",
+                "displayName": "Answering Agent ID (Dispute Log)",
+                "name": "Answering Agent ID (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        },
+        {
+            "arguments": {
+                "column": "276d38b0-f5e7-416b-8126-ae265f05ed40",
+                "displayName": "Service Level Time (Dispute Log)",
+                "name": "Service Level Time (Dispute Log)",
+                "oid": null
+            },
+            "type": "rename-column"
+        }
+    ],
+    "type": "base"
+}

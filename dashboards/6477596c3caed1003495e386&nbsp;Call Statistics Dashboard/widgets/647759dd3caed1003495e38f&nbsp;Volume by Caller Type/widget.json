@@ -1,0 +1,241 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "6477596c3caed1003495e386",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "localhost/Call Statistics",
+        "id": "localhost_aCallIAAaStatistics",
+        "live": false,
+        "title": "Call Statistics"
+    },
+    "desc": "Displays call volume by caller type up to two years. \n•\tPlacing the mouse over this widget will display the total number of calls per caller type. \n•\tTo view information on a specific caller type, select the desired plan on the widget. The widgets will adjust to reflect information for that specific caller type only.  Utilizing filter features will only affect that user’s view.\n•\tTo clear the filter from a widget, select clear selection. To restore the work session dashboard and clear any filters, select the options icon located at the top right corner of the dialog. Select Restore Dashboard.",
+    "drillToDashboardConfig": {
+        "dashboardIds": [
+        ],
+        "displayDashboardsPane": true,
+        "displayFilterPane": true,
+        "displayHeaderRow": true,
+        "displayToolbarRow": true,
+        "drillToDashboardByName": false,
+        "drillToDashboardMenuCaption": "Jump to dashboard",
+        "drillToDashboardNavigateType": 1,
+        "drillToDashboardNavigateTypeCharts": 1,
+        "drillToDashboardNavigateTypeOthers": 3,
+        "drillToDashboardNavigateTypePivot": 2,
+        "drillToDashboardRightMenuCaption": "Jump to ",
+        "drilledDashboardDisplayType": 2,
+        "drilledDashboardPrefix": "",
+        "drilledDashboardsFolderPrefix": "",
+        "excludeFilterDims": [
+        ],
+        "forceZeroInsteadNull": false,
+        "hideDrilledDashboards": true,
+        "hideSharedDashboardsForNonOwner": true,
+        "ignoreFiltersSource": false,
+        "includeFilterDims": [
+        ],
+        "mergeTargetDashboardFilters": false,
+        "modalWindowResize": false,
+        "resetDashFiltersAfterJTD": false,
+        "sameCubeRestriction": true,
+        "sendBreakByValueFilter": true,
+        "sendPieChartMeasureFiltersOnClick": true,
+        "showFolderNameOnMenuSelection": false,
+        "showJTDIcon": true,
+        "volatile": false
+    },
+    "drilledDashboardDisplay": {
+    },
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+            {
+                "items": [
+                    {
+                        "format": {
+                            "continuous": false,
+                            "members": {
+                                "Member": {
+                                    "color": "#6EDA55",
+                                    "isHandPickedColor": true,
+                                    "sortData": "Member",
+                                    "title": "Member"
+                                },
+                                "Provider": {
+                                    "color": "#fc7570",
+                                    "isHandPickedColor": true,
+                                    "sortData": "Provider",
+                                    "title": "Provider"
+                                }
+                            }
+                        },
+                        "instanceid": "1919B-772E-2D",
+                        "jaql": {
+                            "column": "Caller Type",
+                            "datatype": "text",
+                            "dim": "[Call Identification.Caller Type]",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Caller Type"
+                        }
+                    }
+                ],
+                "name": "categories"
+            },
+            {
+                "items": [
+                    {
+                        "format": {
+                            "color_bkp": {
+                                "colorIndex": 0,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "3BBF1-A52F-74",
+                        "jaql": {
+                            "context": {
+                                "[6F4B8-2E3]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                }
+                            },
+                            "formula": "[6F4B8-2E3]",
+                            "sort": "desc",
+                            "title": "[# of unique UNIQUE_CALL]",
+                            "type": "measure"
+                        }
+                    }
+                ],
+                "name": "values"
+            },
+            {
+                "items": [
+                    {
+                        "instanceid": "D6796-FA30-EA",
+                        "jaql": {
+                            "collapsed": true,
+                            "column": "Call Disposition ",
+                            "datasource": {
+                                "address": "LocalHost",
+                                "database": "aCallIAAaStatistics",
+                                "fullname": "localhost/Call Statistics",
+                                "id": "localhost_aCallIAAaStatistics",
+                                "live": false,
+                                "title": "Call Statistics"
+                            },
+                            "datatype": "text",
+                            "dim": "[Disposition.Call Disposition]",
+                            "filter": {
+                                "explicit": true,
+                                "members": [
+                                    "Abandoned",
+                                    "Answered",
+                                    "Interflowed"
+                                ],
+                                "multiSelection": true
+                            },
+                            "merged": true,
+                            "table": "Disposition",
+                            "title": "Call Disposition"
+                        }
+                    }
+                ],
+                "name": "filters"
+            }
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "647759dd3caed1003495e38f",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "select",
+        "drillTarget": {
+            "caption": "Call Statistics Details",
+            "folder": null,
+            "oid": "647897f7be7e45003492535e"
+        },
+        "drillToAnywhere": true,
+        "selector": true,
+        "triggersDomready": true
+    },
+    "prevSortObjects": [
+    ],
+    "style": {
+        "convolution": {
+            "enabled": false,
+            "independentSlicesCount": 7,
+            "minimalIndependentSlicePercentage": 3,
+            "selectedConvolutionType": "byPercentage"
+        },
+        "dataLimits": {
+            "seriesCapacity": 100000
+        },
+        "labels": {
+            "categories": true,
+            "color": "red",
+            "decimals": false,
+            "enabled": true,
+            "fontFamily": "Open Sans",
+            "percent": true,
+            "value": false
+        },
+        "legend": {
+            "enabled": false,
+            "position": "left"
+        },
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+                {
+                    "id": "caller_type",
+                    "plural": "Caller Type",
+                    "singular": "Caller Type",
+                    "title": "Caller Type"
+                },
+                {
+                    "id": "call_disposition",
+                    "plural": "Call Disposition",
+                    "singular": "Call Disposition",
+                    "title": "Call Disposition"
+                }
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        }
+    },
+    "subtype": "pie/classic",
+    "title": "Volume by Caller Type",
+    "type": "chart/pie"
+}

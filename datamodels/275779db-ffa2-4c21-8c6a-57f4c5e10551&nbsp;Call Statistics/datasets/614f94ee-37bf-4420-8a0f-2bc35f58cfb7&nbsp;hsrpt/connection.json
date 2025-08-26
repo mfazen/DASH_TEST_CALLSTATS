@@ -1,0 +1,9 @@
+{
+    "description": "",
+    "name": "GenericJDBC_4 -ffcb13ae-d614f94ee-3",
+    "oid": "85e49172-f08a-44d0-acc3-38f61684a2ff",
+    "provider": "GenericJDBC_4",
+    "supportedModelTypes": [
+        "EXTRACT"
+    ]
+}

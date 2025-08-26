@@ -1,0 +1,540 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "6477596c3caed1003495e386",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "LocalHost/Call Statistics",
+        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+        "title": "Call Statistics"
+    },
+    "desc": "Displays daily call volume split by disposition trending for up to two years. \n•\tPlacing the mouse over a date will display the member service level for that specific date. \n•\tTo view information for a specific date, select the desired date on the widget. The Widgets will adjust to reflect information for that specific date only. Utilizing filter features will only affect that user’s view.\n•\tUsing the scroll filter below this widget will filter down for specific timeframes. Using the scroll filter feature will only affect this widget. \n•\tTo filter all corresponding widgets by grouped selection, left click and drag across the desired information. Click select. All correlating widgets will adjust.\n•\tTo clear the filter from a widget, select clear selection. To restore the work session dashboard and clear any filters, select the options icon located at the top right corner of the dialog. Select Restore Dashboard.",
+    "drillToDashboardConfig": {
+        "dashboardIds": [
+        ],
+        "displayDashboardsPane": true,
+        "displayFilterPane": true,
+        "displayHeaderRow": true,
+        "displayToolbarRow": true,
+        "drillToDashboardByName": false,
+        "drillToDashboardMenuCaption": "Jump to dashboard",
+        "drillToDashboardNavigateType": 1,
+        "drillToDashboardNavigateTypeCharts": 1,
+        "drillToDashboardNavigateTypeOthers": 3,
+        "drillToDashboardNavigateTypePivot": 2,
+        "drillToDashboardRightMenuCaption": "Jump to ",
+        "drilledDashboardDisplayType": 2,
+        "drilledDashboardPrefix": "",
+        "drilledDashboardsFolderPrefix": "",
+        "excludeFilterDims": [
+        ],
+        "forceZeroInsteadNull": false,
+        "hideDrilledDashboards": true,
+        "hideSharedDashboardsForNonOwner": true,
+        "ignoreFiltersSource": false,
+        "includeFilterDims": [
+        ],
+        "mergeTargetDashboardFilters": false,
+        "modalWindowResize": false,
+        "resetDashFiltersAfterJTD": false,
+        "sameCubeRestriction": true,
+        "sendBreakByValueFilter": true,
+        "sendPieChartMeasureFiltersOnClick": true,
+        "showFolderNameOnMenuSelection": false,
+        "showJTDIcon": true,
+        "volatile": false
+    },
+    "drilledDashboardDisplay": {
+    },
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+            {
+                "items": [
+                    {
+                        "format": {
+                            "mask": {
+                                "dateAndTime": "MM/dd/y HH:mm",
+                                "days": "shortDate",
+                                "isdefault": true,
+                                "minutes": "HH:mm",
+                                "months": "MM/yyyy",
+                                "quarters": "yyyy Q",
+                                "weeks": "ww yyyy",
+                                "years": "yyyy"
+                            }
+                        },
+                        "hierarchies": [
+                            "calendar",
+                            "calendar - weeks"
+                        ],
+                        "instanceid": "3A993-B946-BB",
+                        "jaql": {
+                            "column": "Segment Start Date",
+                            "datatype": "datetime",
+                            "dim": "[Call Identification.Segment Start Date (Calendar)]",
+                            "level": "months",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Months in Segment Start Date"
+                        },
+                        "panel": "rows"
+                    }
+                ],
+                "name": "categories"
+            },
+            {
+                "items": [
+                    {
+                        "format": {
+                            "color": {
+                                "color": "#00a808",
+                                "isHandPickedColor": true,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "707DB-2105-CB",
+                        "jaql": {
+                            "context": {
+                                "[280CE-C72]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Answered"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                },
+                                "[3FAB3-424]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                }
+                            },
+                            "formula": "([3FAB3-424],[280CE-C72])",
+                            "title": "Answered",
+                            "type": "measure"
+                        },
+                        "panel": "measures",
+                        "singleSeriesType": "column"
+                    },
+                    {
+                        "format": {
+                            "color": {
+                                "color": "#ff0000",
+                                "isHandPickedColor": true,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "707DB-2105-CB",
+                        "jaql": {
+                            "context": {
+                                "[0D86B-3C2]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Abandoned"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                },
+                                "[3DBF6-356]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                }
+                            },
+                            "formula": "([3DBF6-356],[0D86B-3C2])",
+                            "title": "Abondoned",
+                            "type": "measure"
+                        },
+                        "panel": "measures",
+                        "singleSeriesType": "column"
+                    },
+                    {
+                        "format": {
+                            "color": {
+                                "color": "#218a8c",
+                                "isHandPickedColor": true,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "707DB-2105-CB",
+                        "jaql": {
+                            "context": {
+                                "[186C4-929]": {
+                                    "collapsed": true,
+                                    "column": "Conference Initiated Indicator",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Call Indicators.Conference Initiated Indicator]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Yes"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Call Indicators",
+                                    "title": "Conference Initiated Indicator"
+                                },
+                                "[24A83-5B2]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                },
+                                "[45C5A-3E7]": {
+                                    "collapsed": true,
+                                    "column": "Transfer Indicator",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Call Indicators.Transfer Indicator]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Yes"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Call Indicators",
+                                    "title": "Transfer Indicator"
+                                },
+                                "[DBC23-962]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Answered",
+                                            "Other"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                }
+                            },
+                            "formula": "([24A83-5B2],[DBC23-962],[45C5A-3E7])+([24A83-5B2],[DBC23-962],[186C4-929])",
+                            "title": "Transfers",
+                            "type": "measure"
+                        },
+                        "panel": "measures",
+                        "singleSeriesType": "column"
+                    },
+                    {
+                        "format": {
+                            "color": {
+                                "colorIndex": 0,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "707DB-2105-CB",
+                        "jaql": {
+                            "context": {
+                                "[0A905-5BF]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Abandoned",
+                                            "Answered"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                },
+                                "[85CA7-14E]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                }
+                            },
+                            "formula": "([85CA7-14E],[0A905-5BF])",
+                            "title": "Offered",
+                            "type": "measure"
+                        },
+                        "panel": "measures",
+                        "singleSeriesType": "line"
+                    }
+                ],
+                "name": "values"
+            },
+            {
+                "items": [
+                ],
+                "name": "break by"
+            },
+            {
+                "items": [
+                ],
+                "name": "filters"
+            }
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "64775c463caed1003495e397",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "select",
+        "drillTarget": {
+            "caption": "Call Statistics Details",
+            "folder": null,
+            "oid": "647897f7be7e45003492535e"
+        },
+        "drillToAnywhere": true,
+        "previousScrollerLocation": {
+            "max": null,
+            "min": null
+        },
+        "selector": true,
+        "selectorLocked": false,
+        "triggersDomready": true
+    },
+    "prevSortObjects": [
+    ],
+    "script": "./script.js",
+    "style": {
+        "dataLimits": {
+            "categoriesCapacity": 100000,
+            "seriesCapacity": 50
+        },
+        "legend": {
+            "enabled": true,
+            "position": "bottom"
+        },
+        "lineWidth": {
+            "width": "bold"
+        },
+        "markers": {
+            "enabled": false,
+            "fill": "filled",
+            "size": "small"
+        },
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+                {
+                    "id": "months_in_segment_start_date",
+                    "plural": "Months in Segment Start Date",
+                    "singular": "Months in Segment Start Date",
+                    "title": "Months in Segment Start Date"
+                }
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        },
+        "navigator": {
+            "enabled": true
+        },
+        "seriesLabels": {
+            "enabled": false,
+            "labels": {
+                "enabled": true,
+                "stacked": true,
+                "stackedPercentage": false,
+                "types": {
+                    "count": false,
+                    "percentage": false,
+                    "relative": false,
+                    "totals": false
+                }
+            },
+            "rotation": 0
+        },
+        "xAxis": {
+            "enabled": true,
+            "gridLines": true,
+            "isIntervalEnabled": false,
+            "labels": {
+                "enabled": true,
+                "rotation": 0
+            },
+            "ticks": true,
+            "title": {
+                "enabled": false,
+                "text": "Call Date"
+            },
+            "x2Title": {
+                "enabled": false
+            }
+        },
+        "y2Axis": {
+            "enabled": true,
+            "gridLines": false,
+            "hideMinMax": false,
+            "inactive": true,
+            "isIntervalEnabled": true,
+            "labels": {
+                "enabled": true,
+                "rotation": 0
+            },
+            "logarithmic": false,
+            "ticks": true,
+            "title": {
+                "enabled": false
+            }
+        },
+        "yAxis": {
+            "enabled": true,
+            "gridLines": true,
+            "hideMinMax": false,
+            "inactive": false,
+            "isIntervalEnabled": true,
+            "labels": {
+                "enabled": true,
+                "rotation": 0
+            },
+            "logarithmic": false,
+            "ticks": true,
+            "title": {
+                "enabled": true,
+                "text": "Count"
+            }
+        }
+    },
+    "subtype": "column/stackedcolumn",
+    "title": "Received by Month",
+    "type": "chart/column"
+}

@@ -1,0 +1,467 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "6477596c3caed1003495e386",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "LocalHost/Call Statistics",
+        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+        "title": "Call Statistics"
+    },
+    "desc": "Displays agent volumes of average hold, talk, work, and handle time per agent for up to two years. \n•\tPlacing the mouse over a agent will display the value for that specific agent. \n•\tTo view information for a specific agent, select the desired agent on the widget. The Widgets will adjust to reflect information for that specific agent only. Utilizing filter features will only affect that user’s view.\n•\tUsing the scroll filter below this widget will filter down for specific agents. Using the scroll filter feature will only affect this widget. \n•\tTo filter all corresponding widgets by grouped selection, left click and drag across the desired information. Click select. All correlating widgets will adjust.\n•\tTo clear the filter from a widget, select clear selection. To restore the work session dashboard and clear any filters, select the options icon located at the top right corner of the dialog. Select Restore Dashboard.",
+    "drillToDashboardConfig": {
+        "dashboardIds": [
+        ],
+        "displayDashboardsPane": true,
+        "displayFilterPane": true,
+        "displayHeaderRow": true,
+        "displayToolbarRow": true,
+        "drillToDashboardByName": false,
+        "drillToDashboardMenuCaption": "Jump to dashboard",
+        "drillToDashboardNavigateType": 1,
+        "drillToDashboardNavigateTypeCharts": 1,
+        "drillToDashboardNavigateTypeOthers": 3,
+        "drillToDashboardNavigateTypePivot": 2,
+        "drillToDashboardRightMenuCaption": "Jump to ",
+        "drilledDashboardDisplayType": 2,
+        "drilledDashboardPrefix": "",
+        "drilledDashboardsFolderPrefix": "",
+        "excludeFilterDims": [
+        ],
+        "forceZeroInsteadNull": false,
+        "hideDrilledDashboards": true,
+        "hideSharedDashboardsForNonOwner": true,
+        "ignoreFiltersSource": false,
+        "includeFilterDims": [
+        ],
+        "mergeTargetDashboardFilters": false,
+        "modalWindowResize": false,
+        "resetDashFiltersAfterJTD": false,
+        "sameCubeRestriction": true,
+        "sendBreakByValueFilter": true,
+        "sendPieChartMeasureFiltersOnClick": true,
+        "showFolderNameOnMenuSelection": false,
+        "showJTDIcon": true,
+        "volatile": false
+    },
+    "drilledDashboardDisplay": {
+    },
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+            {
+                "items": [
+                    {
+                        "format": {
+                            "continuous": false
+                        },
+                        "instanceid": "0F159-26CD-55",
+                        "jaql": {
+                            "column": "Answering Agent ID",
+                            "datatype": "text",
+                            "dim": "[Agent Information.Answering Agent ID]",
+                            "merged": true,
+                            "table": "Agent Information",
+                            "title": "Answering Agent ID"
+                        },
+                        "panel": "rows"
+                    }
+                ],
+                "name": "categories"
+            },
+            {
+                "items": [
+                    {
+                        "format": {
+                            "color": {
+                                "colorIndex": 0,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "3DE8A-20BF-BB",
+                        "jaql": {
+                            "context": {
+                                "[37C24-A25]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Answered"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                },
+                                "[E0EC1-3A5]": {
+                                    "column": "Hold Time",
+                                    "datatype": "numeric",
+                                    "dim": "[Call Times.Hold Time]",
+                                    "table": "Call Times",
+                                    "title": "Hold  Time"
+                                }
+                            },
+                            "formula": "(avg([E0EC1-3A5]),[37C24-A25])/60\n",
+                            "title": "Average Hold Time",
+                            "type": "measure"
+                        },
+                        "panel": "measures"
+                    },
+                    {
+                        "format": {
+                            "color": {
+                                "colorIndex": 1,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "3DE8A-20BF-BB",
+                        "jaql": {
+                            "context": {
+                                "[0F6FF-224]": {
+                                    "column": "Talk Time",
+                                    "datatype": "numeric",
+                                    "dim": "[Call Times.Talk Time]",
+                                    "table": "Call Times",
+                                    "title": "Talk Time"
+                                },
+                                "[8F4C8-848]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Answered"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                }
+                            },
+                            "formula": "(avg([0F6FF-224]),[8F4C8-848])/60\n",
+                            "title": "Average Talk Time",
+                            "type": "measure"
+                        },
+                        "panel": "measures"
+                    },
+                    {
+                        "format": {
+                            "color": {
+                                "colorIndex": 2,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "3DE8A-20BF-BB",
+                        "jaql": {
+                            "context": {
+                                "[3A58E-527]": {
+                                    "column": "After Call Work Time",
+                                    "datatype": "numeric",
+                                    "dim": "[Call Times.After Call Work Time]",
+                                    "table": "Call Times",
+                                    "title": "After Call Work Time"
+                                },
+                                "[8EE24-F79]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Answered"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                }
+                            },
+                            "formula": "(avg([3A58E-527]),[8EE24-F79])/60",
+                            "title": "Average Work Time",
+                            "type": "measure"
+                        },
+                        "panel": "measures"
+                    },
+                    {
+                        "format": {
+                            "color": {
+                                "colorIndex": 3,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "3DE8A-20BF-BB",
+                        "jaql": {
+                            "context": {
+                                "[6359E-40F]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                },
+                                "[F624A-D49]": {
+                                    "collapsed": true,
+                                    "column": "Call Disposition ",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[Disposition.Call Disposition]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Answered"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "Disposition",
+                                    "title": "Call Disposition"
+                                }
+                            },
+                            "formula": "([6359E-40F],[F624A-D49])",
+                            "sort": "desc",
+                            "title": "Calls Received",
+                            "type": "measure"
+                        },
+                        "panel": "measures",
+                        "singleSeriesType": "line",
+                        "y2": true
+                    }
+                ],
+                "name": "values"
+            },
+            {
+                "items": [
+                ],
+                "name": "break by"
+            },
+            {
+                "items": [
+                ],
+                "name": "filters"
+            }
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "6478afc0be7e450034925454",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "select",
+        "drillTarget": {
+            "caption": "Call Statistics Details",
+            "folder": null,
+            "oid": "647897f7be7e45003492535e"
+        },
+        "drillToAnywhere": true,
+        "previousScrollerLocation": {
+            "max": null,
+            "min": null
+        },
+        "selector": true,
+        "triggersDomready": true
+    },
+    "prevSortObjects": [
+    ],
+    "script": "./script.js",
+    "style": {
+        "dataLimits": {
+            "categoriesCapacity": 100000,
+            "seriesCapacity": 50
+        },
+        "legend": {
+            "enabled": true,
+            "position": "bottom"
+        },
+        "lineWidth": {
+            "width": "bold"
+        },
+        "markers": {
+            "enabled": false,
+            "fill": "filled",
+            "size": "small"
+        },
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+                {
+                    "id": "answering_agent_id",
+                    "plural": "Answering Agent ID",
+                    "singular": "Answering Agent ID",
+                    "title": "Answering Agent ID"
+                }
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        },
+        "navigator": {
+            "enabled": true
+        },
+        "seriesLabels": {
+            "enabled": false,
+            "labels": {
+                "enabled": true,
+                "stacked": true,
+                "stackedPercentage": false,
+                "types": {
+                    "count": false,
+                    "percentage": false,
+                    "relative": false,
+                    "totals": false
+                }
+            },
+            "rotation": 0
+        },
+        "xAxis": {
+            "enabled": true,
+            "gridLines": true,
+            "isIntervalEnabled": false,
+            "labels": {
+                "enabled": true,
+                "rotation": 0
+            },
+            "ticks": true,
+            "title": {
+                "enabled": false
+            },
+            "x2Title": {
+                "enabled": false
+            }
+        },
+        "y2Axis": {
+            "enabled": true,
+            "gridLines": false,
+            "hideMinMax": false,
+            "inactive": false,
+            "isIntervalEnabled": true,
+            "labels": {
+                "enabled": true,
+                "rotation": 0
+            },
+            "logarithmic": false,
+            "templateMainYHasGridLines": true,
+            "ticks": true,
+            "title": {
+                "enabled": true
+            }
+        },
+        "yAxis": {
+            "enabled": true,
+            "gridLines": true,
+            "hideMinMax": false,
+            "inactive": false,
+            "isIntervalEnabled": true,
+            "labels": {
+                "enabled": true,
+                "rotation": 0
+            },
+            "logarithmic": false,
+            "ticks": true,
+            "title": {
+                "enabled": true,
+                "text": "Minutes"
+            }
+        }
+    },
+    "subtype": "column/stackedcolumn",
+    "title": "Call Time Trending by Agent",
+    "type": "chart/column"
+}

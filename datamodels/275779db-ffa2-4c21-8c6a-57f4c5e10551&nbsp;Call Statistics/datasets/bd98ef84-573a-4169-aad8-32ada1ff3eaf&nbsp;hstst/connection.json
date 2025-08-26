@@ -1,0 +1,9 @@
+{
+    "description": "",
+    "name": "GenericJDBC_111 - 5929925698",
+    "oid": "26350984-0411-4af0-a195-a1c10257654b",
+    "provider": "GenericJDBC_111",
+    "supportedModelTypes": [
+        "EXTRACT"
+    ]
+}

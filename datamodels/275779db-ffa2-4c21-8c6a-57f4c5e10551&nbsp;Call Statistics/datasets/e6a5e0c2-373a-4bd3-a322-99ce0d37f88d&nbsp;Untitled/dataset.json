@@ -1,0 +1,10 @@
+{
+    "database": "",
+    "elasticube": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "oid": "e6a5e0c2-373a-4bd3-a322-99ce0d37f88d",
+    "schemaName": "",
+    "tables": [
+        "./b2d23860-981b-46fc-8a81-6d368a8bc89c/table.json"
+    ],
+    "type": "custom"
+}

@@ -1,0 +1,12 @@
+{
+    "connection": "./connection.json",
+    "database": "",
+    "elasticube": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "oid": "38264f39-9d04-436b-bc28-16e3f027280e",
+    "schemaName": "/opt/sisense/storage/datasets/storage/Dispute Logs/Call Center SLA Dispute Log.xlsx",
+    "tables": [
+        "./67d99e36-bed2-408f-a2ac-edc8f1f2fc78/table.json",
+        "./b45d6c85-4a51-44b9-80dc-8de6f3618e19/table.json"
+    ],
+    "type": "extract"
+}

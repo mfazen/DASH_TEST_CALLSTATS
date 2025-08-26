@@ -1,0 +1,49 @@
+{
+    "analyticalEngine": {
+    },
+    "buildDestination": {
+        "database": null,
+        "destination": "elasticube",
+        "schema": null
+    },
+    "datamodelId": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "datasets": [
+        "./0a122b33-cef7-4c9a-b744-f9d0dc3f65fe/dataset.json",
+        "./0ae3a035-a0d5-494e-8719-df1df329c2bb/dataset.json",
+        "./1360dcb2-ef28-42e8-8561-76e1dde1b008/dataset.json",
+        "./2001d239-98e4-47f9-a9aa-0f2f2471efd3/dataset.json",
+        "./2ffbf8ab-7eef-47b2-837e-2c3e581cbd53/dataset.json",
+        "./38264f39-9d04-436b-bc28-16e3f027280e/dataset.json",
+        "./519aa009-b4e6-4659-95b1-071fe8621d17/dataset.json",
+        "./614f94ee-37bf-4420-8a0f-2bc35f58cfb7/dataset.json",
+        "./7c1c042b-4684-4890-bb96-192b754f56a8/dataset.json",
+        "./bd98ef84-573a-4169-aad8-32ada1ff3eaf/dataset.json",
+        "./bdf75f1d-c8e3-451a-9b7b-737b98d76124/dataset.json",
+        "./e36be4fe-9dd5-4e6c-9396-013cb10fc9b9/dataset.json",
+        "./e6a5e0c2-373a-4bd3-a322-99ce0d37f88d/dataset.json",
+        "./eb004c59-03c9-4de6-8318-1e2130521a42/dataset.json"
+    ],
+    "dependencies": {
+        "perspectives": [
+            "./275779db-ffa2-4c21-8c6a-57f4c5e10551/perspective.json"
+        ]
+    },
+    "experiments": {
+    },
+    "fiscal": "system",
+    "hierarchies": [
+    ],
+    "modelStatistics": {
+        "allTablesPerCollection": true,
+        "enableModelStatistics": true,
+        "maxTablesPerCollection": 10
+    },
+    "oid": "275779db-ffa2-4c21-8c6a-57f4c5e10551",
+    "relationType": "regular",
+    "relations": "./relations.json",
+    "relationsTables": [
+    ],
+    "schemaId": null,
+    "title": "Call Statistics",
+    "type": "extract"
+}

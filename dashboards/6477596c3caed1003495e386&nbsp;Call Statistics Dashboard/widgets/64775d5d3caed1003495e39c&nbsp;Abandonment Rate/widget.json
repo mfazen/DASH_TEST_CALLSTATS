@@ -1,0 +1,256 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "6477596c3caed1003495e386",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "LocalHost/Call Statistics",
+        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+        "title": "Call Statistics"
+    },
+    "desc": "Displays daily call abandonment rate for up to two years. \n•\tPlacing the mouse over a date will display the abandonment rate for that specific date. \n•\tTo view information for a specific date, select the desired date on the widget. The Widgets will adjust to reflect information for that specific date only. Utilizing filter features will only affect that user’s view.\n•\tUsing the scroll filter below this widget will filter down for specific timeframes. Using the scroll filter feature will only affect this widget. \n•\tTo filter all corresponding widgets by grouped selection, left click and drag across the desired information. Click select. All correlating widgets will adjust.\n•\tTo clear the filter from a widget, select clear selection. To restore the work session dashboard and clear any filters, select the options icon located at the top right corner of the dialog. Select Restore Dashboard.",
+    "drillToDashboardConfig": {
+        "dashboardIds": [
+        ],
+        "displayDashboardsPane": true,
+        "displayFilterPane": true,
+        "displayHeaderRow": true,
+        "displayToolbarRow": true,
+        "drillToDashboardByName": false,
+        "drillToDashboardMenuCaption": "Jump to dashboard",
+        "drillToDashboardNavigateType": 3,
+        "drillToDashboardNavigateTypeCharts": 1,
+        "drillToDashboardNavigateTypeOthers": 3,
+        "drillToDashboardNavigateTypePivot": 2,
+        "drillToDashboardRightMenuCaption": "Jump to ",
+        "drilledDashboardDisplayType": 2,
+        "drilledDashboardPrefix": "",
+        "drilledDashboardsFolderPrefix": "",
+        "excludeFilterDims": [
+        ],
+        "forceZeroInsteadNull": false,
+        "hideDrilledDashboards": true,
+        "hideSharedDashboardsForNonOwner": true,
+        "ignoreFiltersSource": false,
+        "includeFilterDims": [
+        ],
+        "mergeTargetDashboardFilters": false,
+        "modalWindowResize": false,
+        "resetDashFiltersAfterJTD": false,
+        "sameCubeRestriction": true,
+        "sendBreakByValueFilter": true,
+        "sendPieChartMeasureFiltersOnClick": true,
+        "showFolderNameOnMenuSelection": false,
+        "showJTDIcon": true,
+        "volatile": false
+    },
+    "drilledDashboardDisplay": {
+    },
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+            {
+                "items": [
+                    {
+                        "format": {
+                            "color": {
+                                "color": "#000000",
+                                "isHandPickedColor": true,
+                                "type": "color"
+                            },
+                            "mask": {
+                                "decimals": 2,
+                                "percent": true,
+                                "percentMultiplier": 100
+                            }
+                        },
+                        "instanceid": "D7186-1BD4-64",
+                        "jaql": {
+                            "context": {
+                                "[182B6-6F0]": {
+                                    "collapsed": true,
+                                    "column": "Abandonement SLA",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "lastBuildTime": "2023-07-18T14:14:49.129Z",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[SLA Calculation.Abandonement SLA]",
+                                    "filter": {
+                                        "explicit": true,
+                                        "members": [
+                                            "Fail"
+                                        ],
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "SLA Calculation",
+                                    "title": "Abandonement SLA"
+                                },
+                                "[DF589-EF2]": {
+                                    "collapsed": true,
+                                    "column": "Abandonement SLA",
+                                    "datasource": {
+                                        "address": "LocalHost",
+                                        "database": "aCallIAAaStatistics",
+                                        "fullname": "LocalHost/Call Statistics",
+                                        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+                                        "lastBuildTime": "2023-07-18T14:14:49.129Z",
+                                        "title": "Call Statistics"
+                                    },
+                                    "datatype": "text",
+                                    "dim": "[SLA Calculation.Abandonement SLA]",
+                                    "filter": {
+                                        "exclude": {
+                                            "members": [
+                                                "N\\A"
+                                            ]
+                                        },
+                                        "explicit": false,
+                                        "multiSelection": true
+                                    },
+                                    "merged": true,
+                                    "table": "SLA Calculation",
+                                    "title": "Abandonement SLA"
+                                },
+                                "[E89A3-1CA]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                }
+                            },
+                            "formula": "([E89A3-1CA],[182B6-6F0])/([E89A3-1CA],[DF589-EF2])",
+                            "title": "Abondonement Rate",
+                            "type": "measure"
+                        },
+                        "panel": "measures"
+                    }
+                ],
+                "name": "value"
+            },
+            {
+                "items": [
+                ],
+                "name": "secondary"
+            },
+            {
+                "items": [
+                ],
+                "name": "min"
+            },
+            {
+                "items": [
+                ],
+                "name": "max"
+            },
+            {
+                "items": [
+                ],
+                "name": "filters"
+            }
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "64775d5d3caed1003495e39c",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "select",
+        "disallowSelector": true,
+        "selector": false,
+        "supportsHierarchies": false,
+        "triggersDomready": true
+    },
+    "prevSortObjects": [
+    ],
+    "script": "./script.js",
+    "style": {
+        "components": {
+            "icon": {
+                "enabled": true,
+                "inactive": true
+            },
+            "secondaryTitle": {
+                "enabled": true,
+                "inactive": true
+            },
+            "title": {
+                "enabled": false,
+                "inactive": false
+            }
+        },
+        "indicator/gauge": {
+            "components": {
+                "labels": {
+                    "enabled": true,
+                    "inactive": false
+                },
+                "secondaryTitle": {
+                    "enabled": true,
+                    "inactive": true
+                },
+                "ticks": {
+                    "enabled": true,
+                    "inactive": false
+                },
+                "title": {
+                    "enabled": true,
+                    "inactive": false
+                }
+            },
+            "skin": "1",
+            "subtype": "round"
+        },
+        "indicator/numeric": {
+            "components": {
+                "icon": {
+                    "enabled": true,
+                    "inactive": false
+                },
+                "secondaryTitle": {
+                    "enabled": true,
+                    "inactive": true
+                },
+                "title": {
+                    "enabled": true,
+                    "inactive": false
+                }
+            },
+            "skin": "vertical",
+            "subtype": "simple"
+        },
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        },
+        "skin": "vertical",
+        "subtype": "simple"
+    },
+    "subtype": "indicator/numeric",
+    "title": "Abandonment Rate",
+    "type": "indicator"
+}

@@ -1,0 +1,84 @@
+{
+    "allowChangeSubscription": false,
+    "dataExploration": false,
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "localhost/Call Statistics",
+        "id": "localhost_aCallIAAaStatistics",
+        "live": false,
+        "title": "Call Statistics"
+    },
+    "defaultFilterRelations": null,
+    "desc": "",
+    "filterRelations": [
+    ],
+    "filters": "./filters.json",
+    "hasPrevioiusVersion": true,
+    "hierarchies": [
+    ],
+    "layout": "./layout.json",
+    "oid": "6477596c3caed1003495e386",
+    "script": "./script.js",
+    "settings": {
+        "autoUpdateOnFiltersChange": true
+    },
+    "style": {
+        "palette": {
+            "colors": [
+                "#00cee6",
+                "#9b9bd7",
+                "#6EDA55",
+                "#fc7570",
+                "#fbb755",
+                "#218A8C"
+            ],
+            "name": "Vivid"
+        }
+    },
+    "subscription": {
+        "active": false,
+        "context": {
+            "dashboardid": "6477596c3caed1003495e386"
+        },
+        "emailSettings": {
+            "isEmail": true,
+            "isPdf": false
+        },
+        "executionPerDay": 1,
+        "isDataChange": true,
+        "reportType": {
+            "inline": true
+        },
+        "schedule": "* * * * * *",
+        "startAt": "2023-05-31",
+        "subscribe": false,
+        "timezone": 240,
+        "type": "onUpdate",
+        "tzName": "America/New_York"
+    },
+    "title": "Call Statistics Dashboard",
+    "widgets": [
+        "./widgets/647759ba3caed1003495e38b/widget.json",
+        "./widgets/647759dd3caed1003495e38f/widget.json",
+        "./widgets/64775c463caed1003495e397/widget.json",
+        "./widgets/64775d5d3caed1003495e39c/widget.json",
+        "./widgets/64775e923caed1003495e3af/widget.json",
+        "./widgets/647760b13caed1003495e3bb/widget.json",
+        "./widgets/647767773caed1003495e3d3/widget.json",
+        "./widgets/64776b423caed1003495e3f1/widget.json",
+        "./widgets/64776ba93caed1003495e3f3/widget.json",
+        "./widgets/647894debe7e450034925340/widget.json",
+        "./widgets/6478afc0be7e450034925454/widget.json",
+        "./widgets/6478b128be7e450034925473/widget.json",
+        "./widgets/651c54c89d9a660032f601b6/widget.json",
+        "./widgets/6549483eb7f01200329bc749/widget.json",
+        "./widgets/6549485eb7f01200329bc74e/widget.json",
+        "./widgets/65b7bed0d1a17a00324a49a7/widget.json",
+        "./widgets/65b7c002d1a17a00324a49b7/widget.json",
+        "./widgets/65b7c004d1a17a00324a49b9/widget.json",
+        "./widgets/65b7c0c0d1a17a00324a49d3/widget.json",
+        "./widgets/65b7c0c2d1a17a00324a49d5/widget.json",
+        "./widgets/65c2867dc70db000326ec8b3/widget.json"
+    ]
+}

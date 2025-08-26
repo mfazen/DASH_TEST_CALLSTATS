@@ -1,0 +1,165 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQ_ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQ_ID",
+            "oid": "82c5cd08-7c0b-4abd-b15f-4a581c134591",
+            "precision": 41,
+            "scale": 0,
+            "size": 41,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "After Call Work Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "After Call Work Time",
+            "oid": "24d4a558-93bf-402c-a486-62c5f3648a20",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Hold Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Hold Time",
+            "oid": "5eb5cf2c-f57f-4887-9890-9d054291a616",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Transfer Hold Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Transfer Hold Time",
+            "oid": "740ea6f0-d29a-4ce8-a363-333d09723b8e",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Disposition Wait Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Disposition Wait Time",
+            "oid": "aa72f218-9180-44aa-b17b-94ac2c66f5d8",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Total Call Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Total Call Time",
+            "oid": "80623ce9-631e-4a68-9fbe-fab50d326226",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "VDN Processing Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "VDN Processing Time",
+            "oid": "1d21ff4a-f91c-4e72-970d-beef223ce6bd",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Originating Agent Hold Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Originating Agent Hold Time",
+            "oid": "1ad6ce63-3fab-499c-8b2c-d29aa64888ba",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Talk Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Talk Time",
+            "oid": "09d2a8df-a39e-4ac7-a540-a8c28ba40a3e",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Queue Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Queue Time",
+            "oid": "d2e00418-6c57-4fe4-8336-3c707f83d56f",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Ring Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Ring Time",
+            "oid": "18fec175-01bf-4e8e-95bd-67bd45ab38e9",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Service Level Time",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Service Level Time",
+            "oid": "c71ef1cf-c1fb-4ddd-a37b-a571c5736b98",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        }
+    ],
+    "configOptions": {
+        "importQuery": "SELECT \r\nCALLID || SEGMENT || SEGSTART\r\n                AS UNIQ_ID,\r\nACWTIME\tAS \"After Call Work Time\",\r\nANSHOLDTIME\tAS \"Hold Time\",\r\nCONSULTTIME\tAS \"Transfer Hold Time\",\r\nDISPTIME\tAS \"Disposition Wait Time\",\r\nDURATION\tAS \"Total Call Time\",\r\nNETINTIME\tAS \"VDN Processing Time\",\r\nORIGHOLDTIME\tAS \"Originating Agent Hold Time\",\r\nTALKTIME\tAS \"Talk Time\",\r\nQUEUETIME\tAS \"Queue Time\",\r\nRINGTIME\tAS \"Ring Time\",\r\nQUEUETIME+RINGTIME\r\n            AS \"Service Level Time\"\r\n\r\n\r\nFROM BPAAS.ACT_CALL_HISTORY\r\n\r\nWHERE DATE(TO_DATE(LEFT(SEGSTART,10),'MM/DD/YYYY')) > CURRENT_DATE - 2 YEAR\r\n\r\nWITH UR"
+    },
+    "dataset": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "hidden": false,
+    "id": "tq_FAQD8TYfK",
+    "isMaterialized": false,
+    "name": "Call Times",
+    "oid": "4e60eb0d-7734-49b4-89b9-10d5314ebc9c",
+    "schemaName": "hstst",
+    "tupleTransformations": [
+    ],
+    "type": "base"
+}

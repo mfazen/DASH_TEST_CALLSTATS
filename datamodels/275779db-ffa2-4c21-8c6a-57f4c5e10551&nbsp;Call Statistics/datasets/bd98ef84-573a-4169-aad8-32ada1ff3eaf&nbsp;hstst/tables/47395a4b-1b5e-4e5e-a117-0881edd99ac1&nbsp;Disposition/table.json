@@ -1,0 +1,81 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQ_ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQ_ID",
+            "oid": "1c47fdd7-5fe1-4d98-b645-48c00f0eb90e",
+            "precision": 41,
+            "scale": 0,
+            "size": 41,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Call Disposition ",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Call Disposition ",
+            "oid": "c2c13b91-7332-44fa-becf-6cea5dc72e16",
+            "precision": 18,
+            "scale": 0,
+            "size": 18,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Dispostion Vector",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Dispostion Vector",
+            "oid": "2a747832-78ef-41db-a02e-e23daa3b738b",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Dispostion Priority",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Dispostion Priority",
+            "oid": "db42e016-2d25-42b2-8394-f994b39c4a21",
+            "precision": 8,
+            "scale": 0,
+            "size": 8,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Disposition VDN",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Disposition VDN",
+            "oid": "9ca0dac0-787e-4d73-ae3b-c89350420cd8",
+            "precision": 17,
+            "scale": 0,
+            "size": 17,
+            "type": 18
+        }
+    ],
+    "configOptions": {
+        "importQuery": "SELECT \r\nCALLID || SEGMENT || SEGSTART\r\n                AS UNIQ_ID,\r\nCASE \t\r\n    WHEN DISPOSITION = 1 THEN 'Connected'\r\n    WHEN DISPOSITION = 2 THEN 'Answered'\r\n    WHEN DISPOSITION = 3 AND QUEUETIME+RINGTIME <= 15 THEN 'Abandoned-Excluded'  -- uncomment for Clearstone only\r\n    WHEN DISPOSITION = 3 THEN 'Abandoned'\r\n    WHEN DISPOSITION = 4 THEN 'Interflowed'\r\n    WHEN DISPOSITION = 5 THEN 'Forced Busy'\r\n    WHEN DISPOSITION = 6 THEN 'Forced Disconnect'\r\n    WHEN DISPOSITION = 7 THEN 'Other'\r\n    WHEN DISPOSITION = 8 THEN 'ICR Pulled'\r\nEND             AS \"Call Disposition \",\r\nDISPIVECTOR\tAS \"Dispostion Vector\",\r\nCASE \r\n    WHEN DISPPRIORITY = 1 THEN 'No'\r\n    WHEN DISPPRIORITY = 2 THEN 'Yes'\r\n    WHEN DISPPRIORITY = 3 THEN 'Low'\r\n    WHEN DISPPRIORITY = 4 THEN 'Medium'\r\n    WHEN DISPPRIORITY = 5 THEN 'High'\r\n    WHEN DISPPRIORITY = 6 THEN 'Top'\r\n    WHEN DISPPRIORITY = 7 THEN 'Redirect'\r\nEND             AS \"Dispostion Priority\",\r\nDISPVDN\tAS \"Disposition VDN\"\r\n\r\n\r\nFROM BPAAS.ACT_CALL_HISTORY\r\n\r\nWHERE DATE(TO_DATE(LEFT(SEGSTART,10),'MM/DD/YYYY')) > CURRENT_DATE - 2 YEAR\r\n\r\nWITH UR"
+    },
+    "dataset": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "hidden": false,
+    "id": "tq_3PC8Z1MVV",
+    "isMaterialized": false,
+    "name": "Disposition",
+    "oid": "47395a4b-1b5e-4e5e-a117-0881edd99ac1",
+    "schemaName": "hstst",
+    "tupleTransformations": [
+    ],
+    "type": "base"
+}

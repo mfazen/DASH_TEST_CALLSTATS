@@ -1,0 +1,105 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "UNIQ_ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQ_ID",
+            "oid": "be334504-b5fb-4806-905b-f76f0e244f5c",
+            "precision": 41,
+            "scale": 0,
+            "size": 41,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Agent Location ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Agent Location ID",
+            "oid": "a561c8de-928a-47db-b69b-3eb700159c1e",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Caller Location Code",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Caller Location Code",
+            "oid": "ea8db507-c8ac-43a8-9e70-6d2e9d2a32a3",
+            "precision": 3,
+            "scale": 0,
+            "size": 3,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Trunk Location ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Trunk Location ID",
+            "oid": "6d16a3eb-0128-4686-aff5-a5da1a7fc565",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Trunk Location",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Trunk Location",
+            "oid": "5b2c22f1-0082-4d44-8bc9-d08402aafd21",
+            "precision": 10,
+            "scale": 0,
+            "size": 10,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "Observer Agent Location ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Observer Agent Location ID",
+            "oid": "18b709f1-3371-46d7-be1c-abe4bfe52f80",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        },
+        {
+            "hidden": false,
+            "id": "Calling Agent Location ID",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Calling Agent Location ID",
+            "oid": "d2831e49-6de3-4a63-b68b-87d867fc4230",
+            "precision": 0,
+            "scale": 0,
+            "size": 11,
+            "type": 8
+        }
+    ],
+    "configOptions": {
+        "importQuery": "SELECT \r\nCALLID || SEGMENT || SEGSTART\r\n                AS UNIQ_ID,\r\nANS_LOCID\tAS \"Agent Location ID\",\r\nCALLING_II\tAS \"Caller Location Code\",\r\nEQ_LOCID\tAS \"Trunk Location ID\",\r\nEQLOC\tAS \"Trunk Location\",\r\nOBS_LOCID\tAS \"Observer Agent Location ID\",\r\nORIG_LOCID\tAS \"Calling Agent Location ID\"\r\n\r\nFROM BPAAS.ACT_CALL_HISTORY\r\n\r\nWHERE DATE(TO_DATE(LEFT(SEGSTART,10),'MM/DD/YYYY')) > CURRENT_DATE - 2 YEAR\r\n\r\nWITH UR"
+    },
+    "dataset": "bd98ef84-573a-4169-aad8-32ada1ff3eaf",
+    "hidden": false,
+    "id": "tq_DmxWD0rzr",
+    "isMaterialized": false,
+    "name": "Location Information",
+    "oid": "cd0afa41-b51d-4a35-808c-ac596692af62",
+    "schemaName": "hstst",
+    "tupleTransformations": [
+    ],
+    "type": "base"
+}

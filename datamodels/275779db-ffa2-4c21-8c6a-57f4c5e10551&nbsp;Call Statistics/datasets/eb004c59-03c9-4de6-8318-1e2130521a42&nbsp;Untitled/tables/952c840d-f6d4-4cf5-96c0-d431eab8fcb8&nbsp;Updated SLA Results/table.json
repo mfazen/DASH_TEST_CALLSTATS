@@ -1,0 +1,82 @@
+{
+    "buildBehavior": {
+        "accumulativeConfig": null,
+        "type": "sync"
+    },
+    "columns": [
+        {
+            "hidden": true,
+            "id": "fc5faa6a-97d8-4ba3-aedc-14ce47c99862",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "UNIQUE_CALL",
+            "oid": "9141ce1c-be9b-4803-a3a8-e31210be5243",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "537bdbb3-7a69-4602-8adb-48add5018abd",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Average Speed of Answer SLA",
+            "oid": "a8635b42-3723-4b87-922d-db3c00a84277",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "41e9323b-1132-4298-ae4d-d14b37ca16ae",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Abandonement SLA",
+            "oid": "bdf98539-8116-441c-9a00-859a52f194ec",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "1a3145c5-be8a-4457-9dfa-932fb679a236",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Disconnect SLA",
+            "oid": "668b3a49-827a-4496-8757-fbbf637ce0c7",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        },
+        {
+            "hidden": false,
+            "id": "9c278295-8849-4b67-9709-a3e7374b7c93",
+            "indexed": true,
+            "isUpsertBy": false,
+            "name": "Updated Hold Time SLA",
+            "oid": "dda282d2-d64c-4f4f-8b98-e3002c2a6852",
+            "precision": 0,
+            "scale": 0,
+            "size": 0,
+            "type": 18
+        }
+    ],
+    "dataset": "eb004c59-03c9-4de6-8318-1e2130521a42",
+    "expression": {
+        "expression": "./table.sql",
+        "isDatabaseDialect": false,
+        "oid": "ad2dadda-bb86-43c9-bb0e-26e817a357e6"
+    },
+    "hidden": false,
+    "id": "Updated SLA Results",
+    "isMaterialized": null,
+    "name": "Updated SLA Results",
+    "oid": "952c840d-f6d4-4cf5-96c0-d431eab8fcb8",
+    "tupleTransformations": [
+    ],
+    "type": "custom"
+}

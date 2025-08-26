@@ -1,0 +1,55 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "6477596c3caed1003495e386",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "LocalHost/Call Statistics",
+        "id": "aLOCALHOST_aCALLIAAaSTATISTICS",
+        "title": "Call Statistics"
+    },
+    "desc": null,
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "65c2867dc70db000326ec8b3",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "select",
+        "designPanelConfig": {
+            "selectedItem": -1,
+            "shouldRender": true
+        },
+        "selector": false,
+        "triggersDomready": true
+    },
+    "style": {
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        }
+    },
+    "subtype": "Filter Bookmarks",
+    "title": "",
+    "type": "Filter Bookmarks"
+}

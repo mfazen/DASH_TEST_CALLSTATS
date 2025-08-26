@@ -1,0 +1,596 @@
+{
+    "defaultFilters": [
+        {
+            "instanceid": "E3200-8A84-8F",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Call ID",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Call Identification.Call ID]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Call Identification",
+                "title": "Call ID"
+            }
+        },
+        {
+            "instanceid": "5F90F-152A-A1",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Segment",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Call Identification.Segment]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Call Identification",
+                "title": "Segment"
+            }
+        },
+        {
+            "instanceid": "30D43-194F-1A",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Call Disposition ",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Disposition.Call Disposition]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Disposition",
+                "title": "Call Disposition"
+            }
+        },
+        {
+            "instanceid": "21F89-FE97-A6",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Segment Start Date",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "datetime",
+                "dim": "[Call Identification.Segment Start Date (Calendar)]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "level": "days",
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Days in Segment Start Date"
+            }
+        },
+        {
+            "instanceid": "56AAA-D6E1-CC",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Segment End Date",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "datetime",
+                "dim": "[Call Identification.Segment End Date (Calendar)]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "level": "days",
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Days in Segment End Date"
+            }
+        },
+        {
+            "instanceid": "00420-30B9-03",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Plan Name",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Skill Information.Plan Name]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Skill Information",
+                "title": "Plan Name"
+            }
+        },
+        {
+            "instanceid": "DEE3E-1A46-62",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Caller Type",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Call Identification.Caller Type]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Caller Type"
+            }
+        },
+        {
+            "instanceid": "5A6DB-8475-AF",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Caller Dialed Number",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Call Identification.Caller Dialed Number]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Caller Dialed Number"
+            }
+        },
+        {
+            "instanceid": "DA187-1FE4-53",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "ANI Number",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Call Identification.ANI Number]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Call Identification",
+                "title": "ANI Number"
+            }
+        },
+        {
+            "instanceid": "8F575-0A49-9D",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Answering Agent ID",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Agent Information.Answering Agent ID]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Agent Information",
+                "title": "Answering Agent ID"
+            }
+        },
+        {
+            "instanceid": "89ED8-68C0-5E",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Answering Agent Mode",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Agent Information.Answering Agent Mode]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Agent Information",
+                "title": "Answering Agent Mode"
+            }
+        }
+    ],
+    "filters": [
+        {
+            "instanceid": "E3200-8A84-8F",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Call ID",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Call Identification.Call ID]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Call Identification",
+                "title": "Call ID"
+            }
+        },
+        {
+            "instanceid": "5F90F-152A-A1",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Segment",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Call Identification.Segment]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Call Identification",
+                "title": "Segment"
+            }
+        },
+        {
+            "instanceid": "30D43-194F-1A",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Call Disposition ",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Disposition.Call Disposition]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Disposition",
+                "title": "Call Disposition"
+            }
+        },
+        {
+            "instanceid": "21F89-FE97-A6",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Segment Start Date",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "datetime",
+                "dim": "[Call Identification.Segment Start Date (Calendar)]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "level": "days",
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Days in Segment Start Date"
+            }
+        },
+        {
+            "instanceid": "56AAA-D6E1-CC",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Segment End Date",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "datetime",
+                "dim": "[Call Identification.Segment End Date (Calendar)]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "level": "days",
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Days in Segment End Date"
+            }
+        },
+        {
+            "instanceid": "00420-30B9-03",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Plan Name",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Skill Information.Plan Name]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Skill Information",
+                "title": "Plan Name"
+            }
+        },
+        {
+            "instanceid": "DEE3E-1A46-62",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Caller Type",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Call Identification.Caller Type]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Caller Type"
+            }
+        },
+        {
+            "instanceid": "5A6DB-8475-AF",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Caller Dialed Number",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Call Identification.Caller Dialed Number]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Call Identification",
+                "title": "Caller Dialed Number"
+            }
+        },
+        {
+            "instanceid": "DA187-1FE4-53",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "ANI Number",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Call Identification.ANI Number]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Call Identification",
+                "title": "ANI Number"
+            }
+        },
+        {
+            "instanceid": "8F575-0A49-9D",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Answering Agent ID",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "text",
+                "dim": "[Agent Information.Answering Agent ID]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "merged": true,
+                "table": "Agent Information",
+                "title": "Answering Agent ID"
+            }
+        },
+        {
+            "instanceid": "89ED8-68C0-5E",
+            "isCascading": false,
+            "jaql": {
+                "collapsed": true,
+                "column": "Answering Agent Mode",
+                "datasource": {
+                    "address": "LocalHost",
+                    "database": "aCallIAAaStatistics",
+                    "fullname": "localhost/Call Statistics",
+                    "id": "localhost_aCallIAAaStatistics",
+                    "live": false,
+                    "title": "Call Statistics"
+                },
+                "datatype": "numeric",
+                "dim": "[Agent Information.Answering Agent Mode]",
+                "filter": {
+                    "all": true,
+                    "explicit": false,
+                    "multiSelection": true
+                },
+                "isDashboardFilter": true,
+                "table": "Agent Information",
+                "title": "Answering Agent Mode"
+            }
+        }
+    ]
+}

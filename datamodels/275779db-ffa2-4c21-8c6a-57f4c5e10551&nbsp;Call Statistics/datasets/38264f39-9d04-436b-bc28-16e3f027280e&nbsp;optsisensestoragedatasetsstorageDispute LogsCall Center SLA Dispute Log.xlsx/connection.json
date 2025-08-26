@@ -1,0 +1,9 @@
+{
+    "description": "",
+    "name": "Excel -fdf69d1d-a38264f39-9",
+    "oid": "a4d5896b-a41d-4dbb-b11c-8009ca340d09",
+    "provider": "Excel",
+    "supportedModelTypes": [
+        "EXTRACT"
+    ]
+}

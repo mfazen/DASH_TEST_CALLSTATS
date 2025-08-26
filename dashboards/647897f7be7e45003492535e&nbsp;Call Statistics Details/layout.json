@@ -1,0 +1,71 @@
+{
+    "layout": {
+        "columns": [
+            {
+                "cells": [
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "defaultWidth": 512,
+                                        "height": "52px",
+                                        "maxHeight": 400,
+                                        "maxWidth": 2048,
+                                        "minHeight": 80,
+                                        "minWidth": 128,
+                                        "widgetid": "65c2881ac70db000326ec8d0"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 748.333,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    },
+                    {
+                        "subcells": [
+                            {
+                                "elements": [
+                                    {
+                                        "autoHeight": "771px",
+                                        "defaultWidth": 512,
+                                        "height": "771px",
+                                        "maxHeight": 2048,
+                                        "maxWidth": 2048,
+                                        "minHeight": 256,
+                                        "minWidth": 256,
+                                        "widgetid": "64789a00be7e4500349253df"
+                                    }
+                                ],
+                                "index": 0,
+                                "pxlWidth": 751,
+                                "stretchable": false,
+                                "width": 100
+                            }
+                        ]
+                    }
+                ],
+                "index": 0,
+                "pxlWidth": 751,
+                "width": 100
+            }
+        ],
+        "container": {
+            "sizzle1707244843507": {
+                "undefined": {
+                    "parentNode": [
+                        2359.2596899201444,
+                        23,
+                        true
+                    ]
+                }
+            }
+        },
+        "instanceid": "B4960-E329-81",
+        "type": "columnar"
+    },
+    "previewLayout": [
+    ]
+}

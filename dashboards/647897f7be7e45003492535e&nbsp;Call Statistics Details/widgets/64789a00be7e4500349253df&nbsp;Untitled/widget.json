@@ -1,0 +1,657 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "647897f7be7e45003492535e",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "localhost/Call Statistics",
+        "id": "localhost_aCallIAAaStatistics",
+        "live": false,
+        "title": "Call Statistics"
+    },
+    "desc": null,
+    "lastOpened": null,
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+            {
+                "items": [
+                    {
+                        "field": {
+                            "id": "[Call Identification.Call ID]",
+                            "index": 0
+                        },
+                        "format": {
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": false
+                                }
+                            }
+                        },
+                        "instanceid": "08635-1488-82",
+                        "jaql": {
+                            "column": "Call ID",
+                            "datatype": "numeric",
+                            "dim": "[Call Identification.Call ID]",
+                            "table": "Call Identification",
+                            "title": "Call ID"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "12397-F668-AD",
+                        "jaql": {
+                            "column": "Segment",
+                            "datatype": "numeric",
+                            "dim": "[Call Identification.Segment]",
+                            "table": "Call Identification",
+                            "title": "Segment"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "B1A7C-BD2D-AD",
+                        "jaql": {
+                            "column": "Call Disposition ",
+                            "datatype": "text",
+                            "dim": "[Disposition.Call Disposition]",
+                            "merged": true,
+                            "table": "Disposition",
+                            "title": "Call Disposition"
+                        }
+                    },
+                    {
+                        "format": {
+                            "mask": {
+                                "dateAndTime": "MM/dd/y HH:mm",
+                                "days": "MM/dd/yyyy",
+                                "minutes": "HH:mm",
+                                "months": "MM/yyyy",
+                                "quarters": "yyyy Q",
+                                "weeks": "ww yyyy",
+                                "years": "yyyy"
+                            }
+                        },
+                        "hierarchies": [
+                            "calendar",
+                            "calendar - weeks"
+                        ],
+                        "instanceid": "D96AF-D6EC-84",
+                        "jaql": {
+                            "column": "Segment Start Date",
+                            "datatype": "datetime",
+                            "dim": "[Call Identification.Segment Start Date (Calendar)]",
+                            "level": "days",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Segment Start Date"
+                        }
+                    },
+                    {
+                        "format": {
+                            "mask": {
+                                "dateAndTime": "MM/dd/y HH:mm",
+                                "minutes": "HH:mm",
+                                "months": "MM/yyyy",
+                                "quarters": "yyyy Q",
+                                "weeks": "ww yyyy",
+                                "years": "yyyy"
+                            }
+                        },
+                        "instanceid": "05771-DF33-F8",
+                        "jaql": {
+                            "bucket": "1",
+                            "column": "Segment Start Date",
+                            "datatype": "datetime",
+                            "dim": "[Call Identification.Segment Start Date (Calendar)]",
+                            "level": "minutes",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Segment Start Time"
+                        }
+                    },
+                    {
+                        "format": {
+                            "mask": {
+                                "dateAndTime": "MM/dd/y HH:mm",
+                                "days": "MM/dd/yyyy",
+                                "minutes": "HH:mm",
+                                "months": "MM/yyyy",
+                                "quarters": "yyyy Q",
+                                "weeks": "ww yyyy",
+                                "years": "yyyy"
+                            }
+                        },
+                        "hierarchies": [
+                            "calendar",
+                            "calendar - weeks"
+                        ],
+                        "instanceid": "F6A1B-0648-E6",
+                        "jaql": {
+                            "column": "Segment End Date",
+                            "datatype": "datetime",
+                            "dim": "[Call Identification.Segment End Date (Calendar)]",
+                            "level": "days",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Segment End Date"
+                        }
+                    },
+                    {
+                        "format": {
+                            "mask": {
+                                "dateAndTime": "MM/dd/y HH:mm",
+                                "days": "shortDate",
+                                "isdefault": true,
+                                "minutes": "HH:mm",
+                                "months": "MM/yyyy",
+                                "quarters": "yyyy Q",
+                                "weeks": "ww yyyy",
+                                "years": "yyyy"
+                            }
+                        },
+                        "instanceid": "5DFE1-A995-FA",
+                        "jaql": {
+                            "bucket": "1",
+                            "column": "Segment End Date",
+                            "datatype": "datetime",
+                            "dim": "[Call Identification.Segment End Date (Calendar)]",
+                            "level": "minutes",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Segment End Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "E465D-117D-B5",
+                        "jaql": {
+                            "column": "Plan Name",
+                            "datatype": "text",
+                            "dim": "[Skill Information.Plan Name]",
+                            "merged": true,
+                            "table": "Skill Information",
+                            "title": "Plan Name"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "59124-8EB7-2E",
+                        "jaql": {
+                            "column": "Caller Type",
+                            "datatype": "text",
+                            "dim": "[Call Identification.Caller Type]",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Caller Type"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "29E5E-E5C4-CC",
+                        "jaql": {
+                            "column": "Universal Call Identifier",
+                            "datatype": "text",
+                            "dim": "[Call Identification.Universal Call Identifier]",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Universal Call Identifier"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "6171A-91C4-15",
+                        "jaql": {
+                            "column": "Caller Dialed Number",
+                            "datatype": "text",
+                            "dim": "[Call Identification.Caller Dialed Number]",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "Caller Dialed Number"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "381D5-B38E-BD",
+                        "jaql": {
+                            "column": "ANI Number",
+                            "datatype": "text",
+                            "dim": "[Call Identification.ANI Number]",
+                            "merged": true,
+                            "table": "Call Identification",
+                            "title": "ANI Number"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "A6B82-D860-54",
+                        "jaql": {
+                            "column": "Answering Agent ID",
+                            "datatype": "text",
+                            "dim": "[Agent Information.Answering Agent ID]",
+                            "merged": true,
+                            "table": "Agent Information",
+                            "title": "Answering Agent ID"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "1D6EB-FF99-FE",
+                        "jaql": {
+                            "column": "Answering Agent Mode",
+                            "datatype": "numeric",
+                            "dim": "[Agent Information.Answering Agent Mode]",
+                            "table": "Agent Information",
+                            "title": "Answering Agent Mode"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "B9E96-09DD-54",
+                        "jaql": {
+                            "column": "After Call Work Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.After Call Work Time]",
+                            "table": "Call Times",
+                            "title": "After Call Work Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "CCFC2-DB20-28",
+                        "jaql": {
+                            "column": "Disposition Wait Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Disposition Wait Time]",
+                            "table": "Call Times",
+                            "title": "Disposition Wait Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "390EE-32E3-C0",
+                        "jaql": {
+                            "column": "Hold Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Hold Time]",
+                            "table": "Call Times",
+                            "title": "Hold Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "8E65A-EB7C-58",
+                        "jaql": {
+                            "column": "Originating Agent Hold Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Originating Agent Hold Time]",
+                            "table": "Call Times",
+                            "title": "Originating Agent Hold Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "B22C4-1D09-C2",
+                        "jaql": {
+                            "column": "Queue Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Queue Time]",
+                            "table": "Call Times",
+                            "title": "Queue Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "31EC0-E9CF-F7",
+                        "jaql": {
+                            "column": "Ring Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Ring Time]",
+                            "table": "Call Times",
+                            "title": "Ring Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "CE7AF-6A9B-87",
+                        "jaql": {
+                            "column": "Service Level Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Service Level Time]",
+                            "table": "Call Times",
+                            "title": "Service Level Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "145FC-F0E6-52",
+                        "jaql": {
+                            "column": "Talk Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Talk Time]",
+                            "table": "Call Times",
+                            "title": "Talk Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "78E8B-09C8-CA",
+                        "jaql": {
+                            "column": "Total Call Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Total Call Time]",
+                            "table": "Call Times",
+                            "title": "Total Call Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "F8DD1-0695-C1",
+                        "jaql": {
+                            "column": "Transfer Hold Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.Transfer Hold Time]",
+                            "table": "Call Times",
+                            "title": "Transfer Hold Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "0BE18-6726-03",
+                        "jaql": {
+                            "column": "VDN Processing Time",
+                            "datatype": "numeric",
+                            "dim": "[Call Times.VDN Processing Time]",
+                            "table": "Call Times",
+                            "title": "VDN Processing Time"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "A6937-2D1C-2A",
+                        "jaql": {
+                            "column": "Agent Release Indicator",
+                            "datatype": "text",
+                            "dim": "[Call Indicators.Agent Release Indicator]",
+                            "merged": true,
+                            "table": "Call Indicators",
+                            "title": "Agent Release Indicator"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "546B8-9C74-9C",
+                        "jaql": {
+                            "column": "Conference Initiated Indicator",
+                            "datatype": "text",
+                            "dim": "[Call Indicators.Conference Initiated Indicator]",
+                            "merged": true,
+                            "table": "Call Indicators",
+                            "title": "Conference Initiated Indicator"
+                        }
+                    },
+                    {
+                        "format": {
+                        },
+                        "instanceid": "38FD8-EBC0-80",
+                        "jaql": {
+                            "column": "Transfer Indicator",
+                            "datatype": "text",
+                            "dim": "[Call Indicators.Transfer Indicator]",
+                            "merged": true,
+                            "table": "Call Indicators",
+                            "title": "Transfer Indicator"
+                        }
+                    }
+                ],
+                "name": "Columns"
+            },
+            {
+                "items": [
+                ],
+                "name": "filters"
+            }
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "64789a00be7e4500349253df",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "filter",
+        "designPanelConfig": {
+            "selectedItem": -1,
+            "shouldRender": true
+        },
+        "selector": false,
+        "shouldRefreshData": false,
+        "triggersDomready": true
+    },
+    "prevSortObjects": [
+    ],
+    "shownErrorAboutCustomFormats": false,
+    "style": {
+        "enablePresets": true,
+        "enableToolbar": true,
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+                {
+                    "id": "call_id",
+                    "plural": "Call ID",
+                    "singular": "Call ID",
+                    "title": "Call ID"
+                },
+                {
+                    "id": "segment",
+                    "plural": "Segment",
+                    "singular": "Segment",
+                    "title": "Segment"
+                },
+                {
+                    "id": "call_disposition",
+                    "plural": "Call Disposition",
+                    "singular": "Call Disposition",
+                    "title": "Call Disposition"
+                },
+                {
+                    "id": "segment_start_date",
+                    "plural": "Segment Start Date",
+                    "singular": "Segment Start Date",
+                    "title": "Segment Start Date"
+                },
+                {
+                    "id": "segment_start_time",
+                    "plural": "Segment Start Time",
+                    "singular": "Segment Start Time",
+                    "title": "Segment Start Time"
+                },
+                {
+                    "id": "segment_end_date",
+                    "plural": "Segment End Date",
+                    "singular": "Segment End Date",
+                    "title": "Segment End Date"
+                },
+                {
+                    "id": "segment_end_time",
+                    "plural": "Segment End Time",
+                    "singular": "Segment End Time",
+                    "title": "Segment End Time"
+                },
+                {
+                    "id": "plan_name",
+                    "plural": "Plan Name",
+                    "singular": "Plan Name",
+                    "title": "Plan Name"
+                },
+                {
+                    "id": "caller_type",
+                    "plural": "Caller Type",
+                    "singular": "Caller Type",
+                    "title": "Caller Type"
+                },
+                {
+                    "id": "universal_call_identifier",
+                    "plural": "Universal Call Identifier",
+                    "singular": "Universal Call Identifier",
+                    "title": "Universal Call Identifier"
+                },
+                {
+                    "id": "caller_dialed_number",
+                    "plural": "Caller Dialed Number",
+                    "singular": "Caller Dialed Number",
+                    "title": "Caller Dialed Number"
+                },
+                {
+                    "id": "ani_number",
+                    "plural": "ANI Number",
+                    "singular": "ANI Number",
+                    "title": "ANI Number"
+                },
+                {
+                    "id": "answering_agent_id",
+                    "plural": "Answering Agent ID",
+                    "singular": "Answering Agent ID",
+                    "title": "Answering Agent ID"
+                },
+                {
+                    "id": "answering_agent_mode",
+                    "plural": "Answering Agent Mode",
+                    "singular": "Answering Agent Mode",
+                    "title": "Answering Agent Mode"
+                },
+                {
+                    "id": "after_call_work_time",
+                    "plural": "After Call Work Time",
+                    "singular": "After Call Work Time",
+                    "title": "After Call Work Time"
+                },
+                {
+                    "id": "disposition_wait_time",
+                    "plural": "Disposition Wait Time",
+                    "singular": "Disposition Wait Time",
+                    "title": "Disposition Wait Time"
+                },
+                {
+                    "id": "hold_time",
+                    "plural": "Hold Time",
+                    "singular": "Hold Time",
+                    "title": "Hold Time"
+                },
+                {
+                    "id": "originating_agent_hold_time",
+                    "plural": "Originating Agent Hold Time",
+                    "singular": "Originating Agent Hold Time",
+                    "title": "Originating Agent Hold Time"
+                },
+                {
+                    "id": "queue_time",
+                    "plural": "Queue Time",
+                    "singular": "Queue Time",
+                    "title": "Queue Time"
+                },
+                {
+                    "id": "ring_time",
+                    "plural": "Ring Time",
+                    "singular": "Ring Time",
+                    "title": "Ring Time"
+                },
+                {
+                    "id": "service_level_time",
+                    "plural": "Service Level Time",
+                    "singular": "Service Level Time",
+                    "title": "Service Level Time"
+                },
+                {
+                    "id": "talk_time",
+                    "plural": "Talk Time",
+                    "singular": "Talk Time",
+                    "title": "Talk Time"
+                },
+                {
+                    "id": "total_call_time",
+                    "plural": "Total Call Time",
+                    "singular": "Total Call Time",
+                    "title": "Total Call Time"
+                },
+                {
+                    "id": "transfer_hold_time",
+                    "plural": "Transfer Hold Time",
+                    "singular": "Transfer Hold Time",
+                    "title": "Transfer Hold Time"
+                },
+                {
+                    "id": "vdn_processing_time",
+                    "plural": "VDN Processing Time",
+                    "singular": "VDN Processing Time",
+                    "title": "VDN Processing Time"
+                },
+                {
+                    "id": "agent_release_indicator",
+                    "plural": "Agent Release Indicator",
+                    "singular": "Agent Release Indicator",
+                    "title": "Agent Release Indicator"
+                },
+                {
+                    "id": "conference_initiated_indicator",
+                    "plural": "Conference Initiated Indicator",
+                    "singular": "Conference Initiated Indicator",
+                    "title": "Conference Initiated Indicator"
+                },
+                {
+                    "id": "transfer_indicator",
+                    "plural": "Transfer Indicator",
+                    "singular": "Transfer Indicator",
+                    "title": "Transfer Indicator"
+                }
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        }
+    },
+    "subtype": "Advanced Table With Aggregation",
+    "title": "",
+    "type": "Advanced Table With Aggregation"
+}

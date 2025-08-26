@@ -1,0 +1,243 @@
+{
+    "_toDisableOptionsList": {
+        "widgets": {
+            "duplicate": false
+        }
+    },
+    "dashboardid": "6477596c3caed1003495e386",
+    "datasource": {
+        "address": "LocalHost",
+        "database": "aCallIAAaStatistics",
+        "fullname": "localhost/Call Statistics",
+        "id": "localhost_aCallIAAaStatistics",
+        "live": false,
+        "title": "Call Statistics"
+    },
+    "desc": "Displays call volume by plan up to two years. \n•\tPlacing the mouse over this widget will display the total number of calls per plan. \n•\tTo view information on a specific plan, select the desired plan on the widget. The widgets will adjust to reflect information for that specific plan only.  Utilizing filter features will only affect that user’s view.\n•\tTo clear the filter from a widget, select clear selection. To restore the work session dashboard and clear any filters, select the options icon located at the top right corner of the dialog. Select Restore Dashboard.",
+    "drillToDashboardConfig": {
+        "dashboardIds": [
+        ],
+        "displayDashboardsPane": true,
+        "displayFilterPane": true,
+        "displayHeaderRow": true,
+        "displayToolbarRow": true,
+        "drillToDashboardByName": false,
+        "drillToDashboardMenuCaption": "Jump to dashboard",
+        "drillToDashboardNavigateType": 1,
+        "drillToDashboardNavigateTypeCharts": 1,
+        "drillToDashboardNavigateTypeOthers": 3,
+        "drillToDashboardNavigateTypePivot": 2,
+        "drillToDashboardRightMenuCaption": "Jump to ",
+        "drilledDashboardDisplayType": 2,
+        "drilledDashboardPrefix": "",
+        "drilledDashboardsFolderPrefix": "",
+        "excludeFilterDims": [
+        ],
+        "forceZeroInsteadNull": false,
+        "hideDrilledDashboards": true,
+        "hideSharedDashboardsForNonOwner": true,
+        "ignoreFiltersSource": false,
+        "includeFilterDims": [
+        ],
+        "mergeTargetDashboardFilters": false,
+        "modalWindowResize": false,
+        "resetDashFiltersAfterJTD": false,
+        "sameCubeRestriction": true,
+        "sendBreakByValueFilter": true,
+        "sendPieChartMeasureFiltersOnClick": true,
+        "showFolderNameOnMenuSelection": false,
+        "showJTDIcon": true,
+        "volatile": false
+    },
+    "drilledDashboardDisplay": {
+    },
+    "metadata": {
+        "ignore": {
+            "all": false,
+            "dimensions": [
+            ],
+            "ids": [
+            ]
+        },
+        "panels": [
+            {
+                "items": [
+                    {
+                        "field": {
+                            "id": "[Skill Information.Plan Name]",
+                            "index": 0
+                        },
+                        "format": {
+                            "continuous": false,
+                            "members": {
+                                "Align Choice": {
+                                    "color": "#9b9bd7",
+                                    "isHandPickedColor": true,
+                                    "sortData": "Align Choice",
+                                    "title": "Align Choice"
+                                },
+                                "GP Medicare": {
+                                    "color": "#6eda55",
+                                    "isHandPickedColor": true,
+                                    "sortData": "GP Medicare",
+                                    "title": "GP Medicare"
+                                }
+                            }
+                        },
+                        "instanceid": "79270-D3D0-FE",
+                        "jaql": {
+                            "column": "Plan Name",
+                            "datatype": "text",
+                            "dim": "[Skill Information.Plan Name]",
+                            "merged": true,
+                            "table": "Skill Information",
+                            "title": "Plan Name"
+                        }
+                    }
+                ],
+                "name": "categories"
+            },
+            {
+                "items": [
+                    {
+                        "format": {
+                            "mask": {
+                                "abbreviations": {
+                                    "b": false,
+                                    "k": false,
+                                    "m": false,
+                                    "t": false
+                                },
+                                "decimals": "auto",
+                                "number": {
+                                    "separated": true
+                                }
+                            }
+                        },
+                        "instanceid": "3BBF1-A52F-74",
+                        "jaql": {
+                            "context": {
+                                "[FECDB-8BA]": {
+                                    "agg": "count",
+                                    "column": "UNIQUE_CALL",
+                                    "datatype": "text",
+                                    "dim": "[Call Identification.UNIQUE_CALL]",
+                                    "merged": true,
+                                    "table": "Call Identification",
+                                    "title": "# of unique UNIQUE_CALL"
+                                }
+                            },
+                            "formula": "[FECDB-8BA]",
+                            "sort": "desc",
+                            "title": "# Calls",
+                            "type": "measure"
+                        }
+                    }
+                ],
+                "name": "values"
+            },
+            {
+                "items": [
+                    {
+                        "instanceid": "D9C17-4532-D1",
+                        "jaql": {
+                            "collapsed": true,
+                            "column": "Call Disposition ",
+                            "datasource": {
+                                "address": "LocalHost",
+                                "database": "aCallIAAaStatistics",
+                                "fullname": "localhost/Call Statistics",
+                                "id": "localhost_aCallIAAaStatistics",
+                                "lastBuildTime": "2023-06-05T17:28:02.474Z",
+                                "live": false,
+                                "title": "Call Statistics"
+                            },
+                            "datatype": "text",
+                            "dim": "[Disposition.Call Disposition]",
+                            "filter": {
+                                "explicit": true,
+                                "members": [
+                                    "Abandoned",
+                                    "Answered",
+                                    "Interflowed"
+                                ],
+                                "multiSelection": true
+                            },
+                            "merged": true,
+                            "table": "Disposition",
+                            "title": "Call Disposition"
+                        }
+                    }
+                ],
+                "name": "filters"
+            }
+        ],
+        "usedFormulasMapping": {
+        }
+    },
+    "oid": "647759ba3caed1003495e38b",
+    "options": {
+        "autoUpdateOnEveryChange": true,
+        "dashboardFiltersMode": "select",
+        "drillTarget": {
+            "caption": "Call Statistics Details",
+            "folder": null,
+            "oid": "647897f7be7e45003492535e"
+        },
+        "drillToAnywhere": true,
+        "selector": true,
+        "selectorLocked": false,
+        "triggersDomready": true
+    },
+    "prevSortObjects": [
+    ],
+    "style": {
+        "convolution": {
+            "enabled": false,
+            "independentSlicesCount": 7,
+            "minimalIndependentSlicePercentage": 3,
+            "selectedConvolutionType": "byPercentage"
+        },
+        "dataLimits": {
+            "seriesCapacity": 100000
+        },
+        "labels": {
+            "categories": true,
+            "color": "red",
+            "decimals": false,
+            "enabled": true,
+            "fontFamily": "Open Sans",
+            "percent": true,
+            "value": false
+        },
+        "legend": {
+            "enabled": false,
+            "position": "left"
+        },
+        "narration": {
+            "aggregation": "sum",
+            "display": "above",
+            "enabled": false,
+            "format": "bullets",
+            "labels": [
+                {
+                    "id": "plan_name",
+                    "plural": "Plan Name",
+                    "singular": "Plan Name",
+                    "title": "Plan Name"
+                },
+                {
+                    "id": "call_disposition",
+                    "plural": "Call Disposition",
+                    "singular": "Call Disposition",
+                    "title": "Call Disposition"
+                }
+            ],
+            "up_sentiment": "good",
+            "verbosity": "medium"
+        }
+    },
+    "subtype": "pie/classic",
+    "title": "Volume by Plan",
+    "type": "chart/pie"
+}
